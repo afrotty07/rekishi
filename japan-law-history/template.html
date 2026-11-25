@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="大学入試日本史の日本法制史209項目を飛鳥から平成まで年代順で学ぶ。検索・分野別表示・暗記・CSV対応。">
+<title>日本法制史年表｜飛鳥から平成まで｜大学受験日本史</title>
+<style>
+
+    :root { color-scheme: light; --ink:#18263b; --sub:#586476; --muted:#8d96a3; --paper:#f7f7f3; --surface:#fff; --line:#e2e6e8; --navy:#122239; --navy2:#203653; --aqua:#187b7f; --aqua2:#e8f3f1; --gold:#e5c184; --red:#a94636; --shadow: 0 15px 35px rgba(29,42,63,.08); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans", "Yu Gothic",Meiryo,sans-serif; color:var(--ink); background:var(--paper); line-height:1.7; }
+    button,input,select { font:inherit; }
+    button { cursor:pointer; }
+    a { color:var(--aqua); }
+    button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible { outline:3px solid #e4ae43; outline-offset:3px; }
+    .skip { position:absolute; top:-60px; left:16px; background:white; padding:12px 16px; z-index:30; }
+    .skip:focus { top:10px; }
+    .hero { position:relative; overflow:hidden; min-height:445px; padding:26px max(24px, calc((100vw - 1330px)/2)); color:white; background:radial-gradient(ellipse at 90% 8%,rgba(26,104,118,.34),transparent 43%),linear-gradient(115deg,#0f1a2b 12%,#142840 64%,#1a3652); }
+    .hero::before { content:""; pointer-events:none; position:absolute; width:650px; height:650px; right:-135px; top:-188px; border-radius:50%; border:1px solid rgba(221,194,146,.17); box-shadow:0 0 0 73px rgba(221,194,146,.035),0 0 0 148px rgba(221,194,146,.03); }
+    .hero::after { content:""; position:absolute; width:400px; height:400px; right:85px; top:10px; opacity:.18; background:repeating-linear-gradient(90deg, transparent 0 44px,#aac4c9 45px 46px),repeating-linear-gradient(0deg,transparent 0 44px,#aac4c9 45px 46px); transform:rotate(-11deg); mask-image:radial-gradient(circle,#000,transparent 74%); pointer-events:none; }
+    .hero-top,.hero-main,.hero-stats { position:relative; z-index:1; }
+    .hero-top { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { display:flex; align-items:center; gap:12px; color:#f7fafb; font-weight:800; font-size:13px; letter-spacing:.09em; }
+    .brand-symbol { width:29px; height:29px; border:1px solid var(--gold); color:var(--gold); border-radius:4px; display:grid; place-items:center; font-family:serif; font-size:19px; }
+    .mini-tag { font-size:11px; letter-spacing:.16em; color:#c4d3dd; border:1px solid #ffffff40; border-radius:99px; padding:7px 14px; white-space:nowrap; }
+    .hero-main { max-width:820px; padding:60px 0 50px; }
+    .eyebrow { color:var(--gold); letter-spacing:.24em; font-size:11px; font-weight:800; text-transform:uppercase; }
+    .hero h1 { font-family:"Yu Mincho","Hiragino Mincho ProN",serif; font-weight:700; letter-spacing:.035em; line-height:1.22; font-size:clamp(42px,5vw,72px); margin:16px 0 19px; }
+    .hero h1 span { display:block; font-family:inherit; font-size:clamp(23px,2.8vw,37px); color:#dfc7a4; font-weight:500; margin-top:10px; }
+    .hero-sub { color:#d0dce6; font-size:14px; max-width:630px; line-height:2; margin:0 0 26px; }
+    .hero-actions { display:flex; gap:11px; flex-wrap:wrap; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; border-radius:9px; padding:10px 17px; font-size:13px; font-weight:700; border:1px solid transparent; transition:.16s ease; }
+    .btn:hover { transform:translateY(-1px); }
+    .btn-primary { background:#e9c991; color:#18273c; }
+    .btn-ghost { background:#ffffff12; color:#fff; border-color:#ffffff46; }
+    .hero-stats { border-top:1px solid rgba(229,237,243,.19); padding:18px 0 0; display:flex; gap:32px; flex-wrap:wrap; font-size:12px; color:#c0ccd5; }
+    .hero-stats strong { font-size:21px; color:#fff; margin-right:8px; font-variant-numeric:tabular-nums; }
+    .flow-band { max-width:1390px; padding:29px 26px 31px; margin:0 auto; }
+    .flow-title { font-weight:900; color:#6b7885; font-size:11px; letter-spacing:.13em; margin:0 0 14px; }
+    .phase-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); border:1px solid var(--line); border-radius:13px; background:#fff; overflow:hidden; box-shadow:0 3px 12px #202f4108; }
+    .phase { position:relative; padding:15px 16px; border-right:1px solid #e8ebeb; }
+    .phase:last-child { border-right:0; }
+    .phase-no { font-size:10px; font-weight:800; color:var(--aqua); letter-spacing:.1em; }
+    .phase strong { display:block; font-size:13px; margin:4px 0; }
+    .phase span { display:block; color:#718091; font-size:10px; line-height:1.6; }
+    .layout { display:grid; grid-template-columns:226px minmax(0,1fr); gap:34px; align-items:start; max-width:1390px; margin:0 auto; padding:4px 26px 90px; }
+    .sidebar { position:sticky; top:23px; background:var(--surface); border:1px solid var(--line); border-radius:14px; overflow:hidden; box-shadow:0 2px 12px #1d2b4010; }
+    .side-top { padding:20px 18px 14px; border-bottom:1px solid #eff0f0; }
+    .side-heading { display:flex; align-items:center; justify-content:space-between; color:#455669; font-size:12px; font-weight:900; letter-spacing:.09em; }
+    .side-help { color:#89929a; font-size:11px; margin-top:4px; }
+    .era-menu { padding:9px; max-height:min(620px,70vh); overflow:auto; }
+    .era-btn { width:100%; display:flex; justify-content:space-between; align-items:center; text-align:left; gap:8px; border:0; background:transparent; color:#546273; font-size:12px; border-radius:7px; padding:9px 11px; transition:.15s; }
+    .era-btn:hover { background:#f1f5f5; }
+    .era-btn.active { background:#e7f2f0; color:#12686c; font-weight:900; }
+    .era-count { font-size:10px; background:#f1f3f4; color:#81909c; border-radius:6px; min-width:26px; text-align:center; padding:1px 5px; font-variant-numeric:tabular-nums; }
+    .era-btn.active .era-count { background:#d0e8e4; color:#197579; }
+    .side-note { border-top:1px solid #eef1f1; padding:16px 18px 20px; color:#788594; font-size:11px; line-height:1.8; }
+    .side-note strong { display:block; color:#435369; font-size:12px; margin-bottom:4px; }
+    .content { min-width:0; }
+    .section-head { display:flex; justify-content:space-between; align-items:end; flex-wrap:wrap; gap:12px; margin-bottom:17px; }
+    .section-kicker { display:block; font-weight:900; color:var(--aqua); letter-spacing:.2em; font-size:10px; }
+    .section-head h2 { font-family:"Yu Mincho","Hiragino Mincho ProN",serif; font-size:28px; line-height:1.3; margin:6px 0 0; }
+    .section-caption { font-size:11px; color:#8a949e; }
+    .filter { background:#fff; border:1px solid var(--line); border-radius:13px; padding:19px 20px 16px; box-shadow:0 3px 12px #202f4107; }
+    .search-line { display:flex; align-items:stretch; gap:10px; }
+    .search-wrap { flex:1; min-width:0; position:relative; }
+    .search-wrap svg { position:absolute; left:14px; top:50%; transform:translateY(-50%); pointer-events:none; color:#98a4af; }
+    #search { background:#f9fafb; width:100%; height:43px; border:1px solid #dfe5e7; border-radius:8px; padding:0 14px 0 43px; color:#233648; font-size:13px; outline:none; }
+    #search:focus { border-color:#349398; box-shadow:0 0 0 3px #a7dada55; }
+    #reset { padding:0 15px; background:#f3f6f6; color:#516579; border:1px solid #e2e9e9; border-radius:8px; font-size:12px; font-weight:700; }
+    .filter-row { display:flex; align-items:start; flex-wrap:wrap; gap:11px; margin-top:15px; }
+    .filter-label { padding-top:6px; flex:0 0 48px; font-size:11px; font-weight:800; color:#82909c; letter-spacing:.05em; }
+    .chips { display:flex; flex:1; gap:7px; flex-wrap:wrap; }
+    .chip { border-radius:999px; padding:5px 12px; border:1px solid #e0e5e6; color:#697989; background:#fff; font-size:11px; font-weight:700; line-height:1.5; }
+    .chip:hover { border-color:#71aeb0; }
+    .chip.active { background:#186f75; color:white; border-color:#186f75; }
+    .tools-row { margin-top:15px; padding-top:14px; border-top:1px solid #f0f0f0; display:flex; flex-wrap:wrap; gap:9px; align-items:center; justify-content:space-between; }
+    .tool-left,.tool-right { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+    .toolbtn { display:inline-flex; align-items:center; gap:6px; border:1px solid #e0e5e7; border-radius:7px; background:#fff; color:#627384; font-size:11px; padding:6px 10px; font-weight:800; }
+    .toolbtn.active { background:#fff5e5; color:#946322; border-color:#eed5a8; }
+    .toolbtn:hover { background:#f5f8f8; }
+    .sort { border:1px solid #e0e5e7; border-radius:7px; background:#fff; color:#56697c; font-size:11px; padding:6px 9px; }
+    .results-head { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; margin:26px 0 20px; gap:8px; }
+    .results-head strong { font-size:14px; }
+    .results-head span { color:#8b98a4; font-size:11px; }
+    .era-section { margin-bottom:45px; scroll-margin-top:22px; }
+    .era-header { display:flex; align-items:center; gap:12px; margin-bottom:17px; }
+    .era-label { background:#142c45; color:white; border-radius:7px; font-size:10px; padding:5px 11px; font-weight:800; letter-spacing:.1em; }
+    .era-name { font-family:"Yu Mincho","Hiragino Mincho ProN",serif; font-size:23px; font-weight:700; letter-spacing:.08em; }
+    .era-range { margin-left:auto; font-size:11px; color:#9aa3ad; }
+    .era-line { flex:1; max-width:60px; height:1px; background:#d5dde0; }
+    .timeline { border-left:2px solid #d9e2e4; margin-left:110px; padding-left:26px; }
+    .event { position:relative; display:grid; grid-template-columns:1fr; margin:0 0 12px; }
+    .event::before { content:""; position:absolute; width:11px; height:11px; left:-33px; top:22px; border-radius:50%; background:white; border:3px solid #78afb0; box-shadow:0 0 0 4px var(--paper); }
+    .event.major::before { border-color:#d3a25c; background:#f7dba7; }
+    .event-year { position:absolute; right:calc(100% + 37px); width:115px; top:16px; text-align:right; font-size:12px; color:#485970; font-weight:850; line-height:1.5; font-variant-numeric:tabular-nums; }
+    .event-card { min-width:0; position:relative; border:1px solid #e3e8ea; border-radius:10px; background:white; transition:box-shadow .15s,border-color .15s; overflow:hidden; }
+    .event-card:hover { box-shadow:0 8px 23px #192b4311; border-color:#bfd0d2; }
+    .event-top { padding:14px 17px 13px; }
+    .event-meta { display:flex; align-items:center; gap:7px; flex-wrap:wrap; margin-bottom:6px; }
+    .dyn { color:#748598; font-size:10px; letter-spacing:.015em; }
+    .tag { font-size:10px; font-weight:800; padding:2px 8px; border-radius:5px; }
+    .tag.外交 { color:#287184; background:#e7f4f7; }
+    .tag.貿易 { color:#99692f; background:#fbf0df; }
+    .tag.文化 { color:#795d96; background:#f2eefa; }
+    .tag.軍事 { color:#a54d47; background:#fbeceb; }
+    .tag.史料 { color:#4d7c5c; background:#eaf5ed; }
+    .tag.国際情勢 { color:#64718e; background:#eaf0f8; }
+    .importance { font-size:12px; color:#cb9b57; letter-spacing:-.09em; margin-right:3px; white-space:nowrap; }
+    .importance.low { color:#c9d0d4; }
+    .event-title-row { display:flex; justify-content:space-between; align-items:start; gap:10px; }
+    .event-title { font-size:15px; font-weight:900; line-height:1.5; margin:0; }
+    .favorite { background:transparent; flex:0 0 auto; border:0; font-size:18px; padding:0 0 0 5px; color:#b7c0c9; line-height:1.2; }
+    .favorite:hover,.favorite.saved { color:#cb9453; }
+    .event-summary { margin:6px 0 0; color:#596b79; line-height:1.8; font-size:13px; }
+    .event-actions { display:flex; gap:12px; align-items:center; margin-top:10px; }
+    .details-toggle,.reveal { border:0; background:none; color:#197b7c; font-weight:900; font-size:11px; padding:1px 0; }
+    .details-toggle::after { content:" ＋"; }
+    .details-toggle[aria-expanded="true"]::after { content:" −"; }
+    .detail { border-top:1px solid #eaf0f0; padding:14px 17px 16px; background:#fafcfb; }
+    .detail-label { font-size:10px; color:#b08850; font-weight:900; letter-spacing:.09em; }
+    .detail p { margin:5px 0 11px; color:#385066; font-size:13px; line-height:1.85; }
+    .terms { display:flex; gap:5px; flex-wrap:wrap; }
+    .term { font-size:10px; color:#78899a; border:1px solid #dce4e6; background:white; border-radius:4px; padding:3px 7px; }
+    .event.mem .event-title { color:#a6b1ba; letter-spacing:.18em; font-size:13px; }
+    .event.mem .event-summary { display:none; }
+    .event.mem .details-toggle { display:none; }
+    .event.mem .reveal { color:#9a642c; }
+    .empty { background:white; padding:45px 20px; border:1px dashed #d4dcdf; border-radius:13px; text-align:center; color:#758797; font-size:13px; }
+    .empty strong { display:block; color:#293e53; font-size:17px; margin-bottom:7px; }
+    .sources { max-width:1390px; padding:0 26px 75px; margin:0 auto; }
+    .sources-card { border-top:1px solid #dce1e3; padding:31px 0 0; }
+    .sources h2 { font-size:17px; margin:0 0 8px; }
+    .sources p { font-size:12px; color:#637486; line-height:2; max-width:900px; }
+    .sources-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin-top:21px; }
+    .source-link { display:flex; flex-direction:column; justify-content:center; padding:14px 15px; border-radius:8px; border:1px solid #e0e6e9; background:white; color:var(--ink); text-decoration:none; min-height:75px; }
+    .source-link:hover { border-color:#69afb1; }
+    .source-link strong { font-size:12px; }
+    .source-link small { color:#8a9ba8; font-size:10px; margin-top:3px; }
+    .fineprint { color:#96a2af; font-size:11px; margin-top:25px; }
+    .back-to-top { position:fixed; z-index:10; right:21px; bottom:21px; width:43px; height:43px; display:grid; place-items:center; background:#19364a; border:0; color:#fff; border-radius:50%; box-shadow:var(--shadow); font-size:18px; opacity:0; pointer-events:none; transition:.2s; }
+    .back-to-top.visible { opacity:1; pointer-events:auto; }
+.relations-band { max-width:1390px; margin:22px auto 0; padding:20px 26px; } .relations-head { display:flex; justify-content:space-between; align-items:center; gap:15px; flex-wrap:wrap; margin-bottom:14px; } .relations-head strong { display:block;font-size:16px; } .relations-head span { display:block;color:#788594;font-size:12px; } .all-relations { padding:9px 16px; border-radius:8px; background:white; border:1px solid #cddddd; color:#186f75; font-size:12px;font-weight:800; } .all-relations.active { background:#186f75;color:white; } .relations-chips { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:9px; } .relation-chip { background:white; border:1px solid #e1e6e6; border-radius:10px; min-width:0; padding:14px 12px; display:flex; align-items:center; justify-content:center; gap:9px; color:#637386; } .relation-chip.active { background:#e4f3f1;border-color:#187b7f;color:#155e66;box-shadow:0 0 0 1px #187b7f inset; } .relation-chip small { color:#8594a1;font-size:10px; } .region-dot { width:10px; height:10px; display:inline-block;border-radius:50%; background:#64748b; flex:none; } .region-cn { background:#bf6950; } .region-kr {background:#7b60b0;} .region-ru {background:#638ba8;} .region-uk {background:#af8b4e;} .region-us {background:#3c9781;} .region-label {border-radius:4px;padding:2px 7px;font-weight:800;font-size:10px;white-space:nowrap;background:#eef1f2;color:#3c5069;} .region-label-cn {background:#fbeae5;color:#9c523e;} .region-label-kr {background:#f0eafb;color:#73559a;} .region-label-ru {background:#e5f0f6;color:#456d8c;} .region-label-uk {background:#faf1df;color:#947343;} .region-label-us {background:#e2f3ed;color:#2f7968;} 
+    .keynav { display:flex; gap:7px; flex-wrap:wrap; margin-top:13px; }
+    .keynav button { color:#ead5b8; background:#ffffff10; border:1px solid #ffffff33; border-radius:5px; padding:4px 9px; font-size:11px; font-variant-numeric:tabular-nums; }
+    .keynav button:hover { background:#ffffff28; }
+    @media (max-width:1050px) { .layout { grid-template-columns:176px minmax(0,1fr); gap:20px; } .era-range { display:none; } .timeline { margin-left:92px; } .event-year { width:95px; } .phase { padding:12px; } }
+    @media (max-width:700px) { .relations-band { padding:12px 15px; } .relations-chips { grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; } .relation-chip {padding:11px 8px;gap:6px;} .relation-chip strong{font-size:13px;} .hero { min-height:auto; padding:19px 21px; } .hero-main { padding:48px 0 32px; } .hero-top .mini-tag { display:none; } .hero h1 { font-size:42px; } .hero h1 span { font-size:23px; } .hero-stats { padding:15px 0 8px; gap:15px; } .hero-stats strong { font-size:18px; } .flow-band { padding:20px 15px; overflow-x:auto; } .phase-grid { min-width:570px; } .layout { display:block; padding:0 15px 65px; } .sidebar { position:static; margin-bottom:23px; } .era-menu { max-height:none; display:flex; overflow-x:auto; padding:9px; gap:5px; } .era-btn { white-space:nowrap; width:auto; min-width:max-content; gap:7px; padding:8px 12px; } .side-top { padding:13px 16px 9px; } .side-help,.side-note { display:none; } .filter { padding:13px; } .filter-row { gap:6px; } .filter-label { flex-basis:35px; } .chips { gap:5px; } .chip { padding:5px 9px; } .era-header { gap:8px; } .era-name { font-size:21px; } .timeline { margin-left:74px; padding-left:16px; } .event-year { right:calc(100% + 27px); width:78px; font-size:10px; } .event::before { left:-23px; width:10px; height:10px; } .event-top { padding:13px 12px; } .event-title { font-size:13px; } .event-summary { font-size:12px; } .detail { padding:13px 12px; } .sources { padding:0 15px 60px; } .sources-grid { grid-template-columns:1fr; } .section-head h2 { font-size:26px; } .tool-right { width:100%; justify-content:space-between; } }
+    @media (max-width:390px) { .hero h1 { font-size:36px; } .hero h1 span { font-size:20px; } .timeline { margin-left:62px; } .event-year { width:66px; font-size:9px; } }
+    @media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto !important; transition:none !important; } }
+    @media print { @page { margin:12mm; } body { background:white; color:#111; } .hero { background:none; color:black; min-height:0; padding:0 0 14px; } .hero h1 { font-size:28px; margin:8px 0; } .hero h1 span { color:#555; font-size:15px; } .hero-sub,.hero-actions,.hero-stats,.hero-top,.keynav,.relations-band,.phase-grid,.flow-title,.sidebar,.filter,.results-head,.back-to-top,.sources-grid { display:none !important; } .flow-band { padding:0; } .layout { display:block; padding:0; } .section-head { margin:0 0 15px; } .section-head h2 { font-size:17px; } .era-section { margin-bottom:16px; break-inside:avoid-page; } .era-header { margin:0 0 4px; } .era-name { font-size:16px; } .era-label { background:#ddd; color:black; } .timeline { margin-left:90px; border-color:#bbb; } .event { break-inside:avoid-page; margin-bottom:4px; } .event::before { display:none; } .event-year { top:8px; } .event-card { border:0; border-bottom:1px solid #ddd; border-radius:0; } .event-top { padding:5px 9px; } .favorite,.details-toggle,.reveal { display:none; } .event-summary { font-size:10px; margin:2px 0 0; } .event-meta { margin-bottom:0; } .event-title { font-size:11px; } .event.mem .event-title { color:#111; } .event.mem .event-summary { display:block; } .detail { display:none !important; } .sources { padding:0; } .sources p { font-size:10px; } }
+  
+
+  .hero{min-height:400px;background:radial-gradient(ellipse at 88% 2%,rgba(193,143,77,.19),transparent 42%),linear-gradient(112deg,#162335 8%,#213751 65%,#29465a);}
+  .hero h1 span{color:#efcf99}
+  .hero-main{padding:48px 0 35px}
+  .flow-band{padding-top:26px}
+  .concept-band{max-width:1390px;padding:22px 26px 4px;margin:0 auto}
+  .concept-title{display:flex;align-items:center;gap:12px;margin-bottom:12px;flex-wrap:wrap}
+  .concept-title strong{font-size:14px}.concept-title small{color:#8394a3;font-size:11px}
+  .concept-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+  .concept{border:1px solid #e2e7e8;border-radius:10px;padding:13px 15px;background:#fff}
+  .concept span{font-family:"Yu Mincho",serif;color:#986e3d;font-size:23px;font-weight:800}
+  .concept strong{font-size:12px;margin-left:8px}.concept small{display:block;color:#788595;margin-top:5px;line-height:1.65}
+  .tag{background:#e7f1f0;color:#246c72}
+  .law-kind{font-size:10px;border-radius:5px;border:1px solid #e4e7e9;color:#536a78;background:#f8fafb;padding:2px 7px;font-weight:800}
+  .exam-marker{color:#bb873c;font-size:10px;letter-spacing:.09em;font-weight:800}
+  .note-label{margin-top:8px;padding:8px 11px;font-size:11px;border-left:3px solid #ce9a58;background:#fff8ec;color:#755331}
+  .event.mem .event-title{font-size:13px;letter-spacing:0;color:#697d8b}
+  .event.year-mem .event-year{color:#986e3d}
+  .event.year-mem .details-toggle{display:none}
+  .event.year-mem:not(.is-revealed) .event-summary{display:none}
+  .event-card{border-left:3px solid #d9e3e7}
+  .event.major .event-card{border-left-color:#d4a055}
+  .helper{margin:12px 0 0;color:#718396;font-size:11px;line-height:1.75}
+  .site-note{border-left:4px solid #d6a96d;padding:12px 16px;background:#fcf6ed;color:#685a48;font-size:12px;line-height:1.8;border-radius:0 9px 9px 0;margin:15px 0}
+  .filter-row + .filter-row{margin-top:8px}
+  @media(max-width:700px){.concept-band{padding:13px 15px 0}.concept-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.concept{padding:10px 11px}.concept span{font-size:20px}.hero h1{font-size:46px}.phase-grid{min-width:620px}.hero-main{padding:37px 0 28px}}
+  @media print{.concept-band{display:none}.helper{display:none}.event-year{color:#111!important}.event.year-mem .event-summary{display:block}.exam-marker{display:none}}
+
+</style>
+</head>
+<body>
+
+  <a class="skip" href="#explore">年表に移動</a>
+  <header class="hero" id="top">
+    <div class="hero-top">
+      <div class="brand"><span class="brand-symbol" aria-hidden="true">法</span> HISTORICAL ATLAS <span style="opacity:.55;font-weight:400">/ 日本史探究</span></div>
+      <div class="mini-tag">JAPANESE LEGAL HISTORY · EXAM EDITION</div>
+    </div>
+    <div class="hero-main">
+      <div class="eyebrow">法律から読み解く、統治と社会の変化</div>
+      <h1>日本法制史<span>飛鳥から平成まで。</span></h1>
+      <p class="hero-sub">十七条憲法、大宝律令、御成敗式目、武家諸法度、大日本帝国憲法、日本国憲法。<br>大学入試日本史の「法・法度・令・式目・法律」を、209項目の時系列でつかむ。</p>
+      <div class="hero-actions"><button class="btn btn-primary" id="startBtn" type="button">年表をたどる ↓</button><button class="btn btn-ghost" id="csvBtn" type="button">CSVをダウンロード ↗</button></div>
+    </div>
+    <div class="hero-stats">
+      <div><strong id="totalCount">209</strong>収録事項</div>
+      <div><strong>11</strong>時代</div>
+      <div><strong>8</strong>分野</div>
+      <div>制定／施行・出題ポイントまで一緒に</div>
+    </div>
+  </header>
+  <div class="concept-band">
+    <div class="concept-title"><strong>KEY CONCEPTS — 律・令・格・式を区別する</strong><small>最初に仕組みを押さえる</small></div>
+    <div class="concept-grid">
+      <div class="concept"><span>律</span><strong>刑罰</strong><small>犯罪と刑罰の規定</small></div>
+      <div class="concept"><span>令</span><strong>行政</strong><small>官制・土地・人民などの統治規定</small></div>
+      <div class="concept"><span>格</span><strong>改正・補充</strong><small>律令を補い、追加・変更した法</small></div>
+      <div class="concept"><span>式</span><strong>施行細則</strong><small>官司の手続・運用の具体的規定</small></div>
+    </div>
+  </div>
+  <div class="flow-band">
+    <p class="flow-title">THE BIG PICTURE — 法が担ってきた役割の変化</p>
+    <div class="phase-grid">
+      <div class="phase"><div class="phase-no">01 / 古代</div><strong>律令国家の建設</strong><span>中央集権／土地と人民の管理</span></div>
+      <div class="phase"><div class="phase-no">02 / 中世</div><strong>武士のルール</strong><span>所領・裁判／分国法</span></div>
+      <div class="phase"><div class="phase-no">03 / 近世</div><strong>幕藩体制の統制</strong><span>大名・朝廷・村／刑事法</span></div>
+      <div class="phase"><div class="phase-no">04 / 近代</div><strong>憲法と近代法典</strong><span>国民国家／選挙・民法・軍事</span></div>
+      <div class="phase"><div class="phase-no">05 / 戦後〜平成</div><strong>権利と社会保障</strong><span>新憲法／労働・教育・福祉</span></div>
+    </div>
+  </div>
+  <div class="layout" id="explore">
+    <aside class="sidebar" aria-label="時代ナビゲーション">
+      <div class="side-top"><div class="side-heading"><span>時代で探す</span><span aria-hidden="true">⌕</span></div><div class="side-help">選択した時代の法令だけを表示</div></div>
+      <nav class="era-menu" id="eraMenu" aria-label="時代別フィルター"></nav>
+      <div class="side-note"><strong>読むときの視点</strong>誰が定めたのか／誰を対象としたか／何が変わったかを比較しよう。特に「公布・制定」と「施行」は別の日になることがある。</div>
+    </aside>
+    <main class="content">
+      <div class="section-head"><div><span class="section-kicker">EXPLORE THE LAWS</span><h2>法の歴史をたどる。</h2></div><div class="section-caption">法令名・年号・人物・内容から検索</div></div>
+      <div class="filter" aria-label="年表の検索・絞り込み">
+        <div class="search-line">
+          <label class="search-wrap"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"></circle><path d="m16 16 5 5"></path></svg><input type="search" id="search" placeholder="例：御成敗式目、地租改正、治安維持法、1947…" autocomplete="off" aria-label="年表の検索"></label>
+          <button id="reset" type="button">リセット</button>
+        </div>
+        <div class="filter-row"><span class="filter-label">分野</span><div class="chips" id="themeChips" role="group" aria-label="分野フィルター"></div></div>
+        <div class="tools-row">
+          <div class="tool-left">
+            <button class="toolbtn" type="button" id="importantBtn" aria-pressed="false">★ 最重要だけ</button>
+            <button class="toolbtn" type="button" id="savedBtn" aria-pressed="false">☆ 保存した項目</button>
+            <button class="toolbtn" type="button" id="recallBtn" aria-pressed="false">◈ 法令名を隠す</button>
+            <button class="toolbtn" type="button" id="yearRecallBtn" aria-pressed="false">◈ 年号を隠す</button>
+          </div>
+          <div class="tool-right">
+            <select class="sort" id="sortSelect" aria-label="並び順"><option value="asc">古い順に表示</option><option value="desc">新しい順に表示</option></select>
+            <button class="toolbtn" type="button" id="expandBtn">すべて開く</button>
+            <button class="toolbtn" type="button" id="printBtn">⎙ 印刷</button>
+          </div>
+        </div>
+        <p class="helper">★は編集上の入試重要度。年号暗記だけでなく、背景・対象者・法制度の変化を確認してください。</p>
+      </div>
+      <div class="results-head" aria-live="polite"><strong id="resultLabel">209件の法令・関連事項</strong><span id="filterStatus">全時代を表示しています</span></div>
+      <div id="timelineRoot" aria-label="日本法制史年表"></div>
+    </main>
+  </div>
+  <footer class="sources">
+    <div class="sources-card">
+      <span class="section-kicker">SOURCES & NOTES</span>
+      <h2>法制史を学ぶときの注意</h2>
+      <div class="site-note"><strong>「法」と「法ではない関連制度」を区別しています。</strong> 十七条憲法は近代的な憲法とは異なり、五箇条の御誓文や教育勅語は法律ではありません。近江令の実在には議論があり、「慶安の御触書」が1649年の幕府法令として全国公布されたという見解も現在では疑問視されています。</div>
+      <p>対象は飛鳥から平成（2019年4月30日）までです。各項目の年号は原則として制定・公布・発令などの代表年を使用し、施行年が異なるものは本文に明記しました。近代以前の「律・令・法度・式目」や近代以降の法令・条約・勅語・行政制度は法的性格が異なります。入試重要度は編集上の目安です。史学上の異説、年号の幅があるものについては注意を付しています。</p>
+      <div class="sources-grid">
+        <a class="source-link" href="https://www.archives.go.jp/exhibition/digital/rekishitomonogatari/history01.html" target="_blank" rel="noopener noreferrer"><strong>国立公文書館・歴史と物語</strong><small>日本史の主要事項・年表</small></a>
+        <a class="source-link" href="https://da.dl.itc.u-tokyo.ac.jp/portal/node/472518" target="_blank" rel="noopener noreferrer"><strong>東京大学・古代中世法制史料</strong><small>令義解・令集解など</small></a>
+        <a class="source-link" href="https://ndlsearch.ndl.go.jp/rnavi/humanities/post_644" target="_blank" rel="noopener noreferrer"><strong>国立国会図書館・江戸幕府法令集</strong><small>公事方御定書・幕府法</small></a>
+        <a class="source-link" href="https://dajokan.ndl.go.jp/" target="_blank" rel="noopener noreferrer"><strong>日本法令索引〔明治前期編〕</strong><small>明治維新から1886年の法令</small></a>
+        <a class="source-link" href="https://hourei.ndl.go.jp/" target="_blank" rel="noopener noreferrer"><strong>日本法令索引</strong><small>1886年以降の制定・改廃</small></a>
+        <a class="source-link" href="https://www.ndl.go.jp/constitution/" target="_blank" rel="noopener noreferrer"><strong>国立国会図書館・日本国憲法の誕生</strong><small>憲法・戦後改革の史料</small></a>
+        <a class="source-link" href="https://laws.e-gov.go.jp/" target="_blank" rel="noopener noreferrer"><strong>e-Gov 法令検索</strong><small>現行法令の条文参照</small></a>
+        <a class="source-link" href="https://www.teikokushoin.co.jp/faq/detail/952/" target="_blank" rel="noopener noreferrer"><strong>慶安の御触書・史料論点</strong><small>1649年公布説に関する研究上の注意</small></a>
+      </div>
+      <p class="fineprint">日本法制史 / 大学受験日本史の自習・授業用年表・209項目。史料調査への入口を掲載しています。各項目の一次史料と全文を全件照合済みとするものではありません。Webページはオフライン動作・CSV出力対応。</p>
+    </div>
+  </footer>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="ページの先頭に戻る">↑</button>
+
+<script>
+
+  "use strict";
+  const EVENTS = __EVENTS__;
+  const PERIODS = ["飛鳥","奈良","平安","鎌倉","室町","安土桃山","江戸","明治","大正","昭和","平成"];
+  const THEMES = ["すべて","統治・憲法","土地・税","裁判・治安","武家・軍事","教育・文化","経済・産業","社会・労働","外交・対外"];
+  const STATE = {era:"すべて",theme:"すべて",q:"",important:false,savedOnly:false,recall:false,yearRecall:false,desc:false,allExpanded:false};
+  const $ = s => document.querySelector(s);
+  const root = $("#timelineRoot");
+  const esc = v => String(v == null ? "" : v).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const storageKey = "jp-law-history-bookmarks-v1";
+  let saved = new Set(), expanded=new Set(), revealed=new Set();
+  try{saved=new Set(JSON.parse(localStorage.getItem(storageKey)||"[]").filter(x=>typeof x==="string"))}catch(e){saved=new Set()}
+  function persist(){try{localStorage.setItem(storageKey,JSON.stringify([...saved]))}catch(e){}}
+  const countByEra = Object.fromEntries(PERIODS.map(p=>[p,EVENTS.filter(e=>e.era===p).length]));
+  function renderMenus(){
+    $("#eraMenu").innerHTML=["すべて",...PERIODS].map(p=>'<button type="button" class="era-btn '+(STATE.era===p?'active':'')+'" data-era="'+esc(p)+'" aria-pressed="'+(STATE.era===p)+'"><span>'+(p==="すべて"?"すべての時代":esc(p)+"時代")+'</span><span class="era-count">'+(p==="すべて"?EVENTS.length:countByEra[p])+'</span></button>').join("");
+    $("#themeChips").innerHTML=THEMES.map(t=>'<button type="button" data-theme="'+esc(t)+'" class="chip '+(STATE.theme===t?'active':'')+'" aria-pressed="'+(STATE.theme===t)+'">'+esc(t)+'</button>').join("");
+    [["#importantBtn",STATE.important],["#savedBtn",STATE.savedOnly],["#recallBtn",STATE.recall],["#yearRecallBtn",STATE.yearRecall]].forEach(([id,v])=>{$(id).classList.toggle("active",v);$(id).setAttribute("aria-pressed",String(v))});
+    $("#sortSelect").value=STATE.desc?"desc":"asc";
+    $("#expandBtn").textContent=STATE.allExpanded?"すべて閉じる":"すべて開く";
+    $("#totalCount").textContent=String(EVENTS.length);
+  }
+  function matches(e){
+    if(STATE.era!=="すべて"&&e.era!==STATE.era)return false;
+    if(STATE.theme!=="すべて"&&e.theme!==STATE.theme)return false;
+    if(STATE.important&&e.level!==3)return false;
+    if(STATE.savedOnly&&!saved.has(e.id))return false;
+    const text=[e.year,e.title,e.kind,e.theme,e.era,e.summary,e.point,e.note].join(" ").normalize("NFKC").toLowerCase();
+    if(STATE.q&&!text.includes(STATE.q.normalize("NFKC").toLowerCase().trim()))return false;
+    return true;
+  }
+  function eventCard(e){
+    const quiz=STATE.recall||STATE.yearRecall;
+    const show=!quiz||revealed.has(e.id);
+    const isOpen=(STATE.allExpanded||expanded.has(e.id))&&show;
+    const yearText=STATE.yearRecall&&!show?"????":esc(e.year);
+    const titleText=STATE.recall&&!show?"？？？　法令名を思い出そう":esc(e.title);
+    const important=e.level===3?"★★★":e.level===2?"★★":"★";
+    const levelText=e.level===3?"最重要":e.level===2?"重要":"発展";
+    let detail='<div class="detail" id="detail-'+esc(e.id)+'" '+(!isOpen?'hidden':'')+'><div class="detail-label">EXAM NOTE / 入試で押さえるポイント</div><p>'+esc(e.point)+'</p>';
+    if(e.note)detail+='<div class="note-label">補足：'+esc(e.note)+'</div>';
+    detail+='</div>';
+    return '<article class="event '+(e.level===3?'major ':'')+(!show?(STATE.recall?'mem':'year-mem'):'is-revealed')+'" id="event-'+esc(e.id)+'">'
+      +'<div class="event-year">'+yearText+'</div>'
+      +'<div class="event-card"><div class="event-top"><div class="event-meta"><span class="tag">'+esc(e.theme)+'</span><span class="law-kind">'+esc(e.kind)+'</span><span class="importance '+(e.level===1?'low':'')+'" aria-label="重要度：'+levelText+'">'+important+'</span></div>'
+      +'<div class="event-title-row"><h3 class="event-title">'+titleText+'</h3><button type="button" class="favorite '+(saved.has(e.id)?'saved':'')+'" data-save="'+esc(e.id)+'" aria-pressed="'+saved.has(e.id)+'" title="復習用に保存" aria-label="復習用に保存">'+(saved.has(e.id)?'★':'☆')+'</button></div>'
+      +'<p class="event-summary" '+(!show?'hidden':'')+'>'+esc(e.summary)+'</p>'
+      +'<div class="event-actions">'+(quiz?'<button type="button" class="reveal" data-reveal="'+esc(e.id)+'">'+(show?'答えを隠す':'答えを表示する')+' →</button>':'<button type="button" class="details-toggle" data-expand="'+esc(e.id)+'" aria-controls="detail-'+esc(e.id)+'" aria-expanded="'+isOpen+'">入試ポイントを見る</button>')+'</div></div>'+detail+'</div></article>';
+  }
+  function render(){
+    renderMenus();
+    const list=EVENTS.filter(matches).sort((a,b)=>STATE.desc?b.order-a.order:a.order-b.order);
+    $("#resultLabel").textContent=list.length+"件の法令・関連事項";
+    const tags=[STATE.era!=="すべて"?STATE.era+"時代":null,STATE.theme!=="すべて"?STATE.theme:null,STATE.important?"最重要のみ":null,STATE.savedOnly?"保存済み":null,STATE.q?"検索「"+STATE.q+"」":null].filter(Boolean);
+    $("#filterStatus").textContent=tags.length?tags.join(" · "):"全時代を表示しています";
+    if(!list.length){root.innerHTML='<div class="empty"><strong>該当する項目がありません</strong>フィルターや検索語を変更してください。</div>';return;}
+    const eras=STATE.desc?[...PERIODS].reverse():PERIODS;
+    root.innerHTML=eras.map(p=>{
+      const items=list.filter(e=>e.era===p);
+      if(!items.length)return "";
+      return '<section class="era-section" id="era-'+p+'"><div class="era-header"><span class="era-label">'+p+'</span><span class="era-name">'+p+'時代</span><span class="era-line"></span><span class="era-range">'+items.length+'項目</span></div><div class="timeline">'+items.map(eventCard).join("")+'</div></section>';
+    }).join("");
+  }
+  function clearFilters(){
+    STATE.era="すべて";STATE.theme="すべて";STATE.q="";STATE.important=false;STATE.savedOnly=false;STATE.recall=false;STATE.yearRecall=false;STATE.desc=false;STATE.allExpanded=false;
+    $("#search").value="";expanded.clear();revealed.clear();render();
+  }
+  $("#eraMenu").addEventListener("click",e=>{const b=e.target.closest("[data-era]");if(!b)return;STATE.era=b.dataset.era;STATE.allExpanded=false;render();$("#explore").scrollIntoView({behavior:"smooth",block:"start"})});
+  $("#themeChips").addEventListener("click",e=>{const b=e.target.closest("[data-theme]");if(!b)return;STATE.theme=b.dataset.theme;STATE.allExpanded=false;render()});
+  $("#search").addEventListener("input",e=>{STATE.q=e.target.value;STATE.allExpanded=false;render()});
+  $("#reset").addEventListener("click",clearFilters);
+  $("#importantBtn").addEventListener("click",()=>{STATE.important=!STATE.important;render()});
+  $("#savedBtn").addEventListener("click",()=>{STATE.savedOnly=!STATE.savedOnly;render()});
+  $("#recallBtn").addEventListener("click",()=>{STATE.recall=!STATE.recall;STATE.yearRecall=false;STATE.allExpanded=false;revealed.clear();render()});
+  $("#yearRecallBtn").addEventListener("click",()=>{STATE.yearRecall=!STATE.yearRecall;STATE.recall=false;STATE.allExpanded=false;revealed.clear();render()});
+  $("#sortSelect").addEventListener("change",e=>{STATE.desc=e.target.value==="desc";render()});
+  $("#expandBtn").addEventListener("click",()=>{STATE.allExpanded=!STATE.allExpanded;expanded.clear();if(STATE.recall||STATE.yearRecall){STATE.recall=false;STATE.yearRecall=false;revealed.clear()}render()});
+  $("#printBtn").addEventListener("click",()=>window.print());
+  root.addEventListener("click",e=>{
+    const save=e.target.closest("[data-save]");
+    if(save){const id=save.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);persist();render();return}
+    const exp=e.target.closest("[data-expand]");
+    if(exp){const id=exp.dataset.expand;if(STATE.allExpanded){STATE.allExpanded=false;expanded=new Set(EVENTS.filter(matches).map(x=>x.id))}expanded.has(id)?expanded.delete(id):expanded.add(id);render();return}
+    const rev=e.target.closest("[data-reveal]");
+    if(rev){const id=rev.dataset.reveal;revealed.has(id)?revealed.delete(id):revealed.add(id);if(!revealed.has(id))expanded.delete(id);render()}
+  });
+  $("#startBtn").addEventListener("click",()=>$("#explore").scrollIntoView({behavior:"smooth"}));
+  $("#csvBtn").addEventListener("click",()=>{
+    const headers=["時代","年号","法令・制度名","区分","分野","重要度","概要","入試ポイント","補足"];
+    const rows=EVENTS.filter(matches).sort((a,b)=>a.order-b.order).map(e=>[e.era,e.year,e.title,e.kind,e.theme,"★".repeat(e.level),e.summary,e.point,e.note]);
+    const cell=v=>'"'+String(v==null?"":v).replace(/"/g,'""')+'"';
+    const csv='\ufeff'+[headers,...rows].map(r=>r.map(cell).join(",")).join("\r\n");
+    const url=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));
+    const a=document.createElement("a");a.href=url;a.download="日本法制史_大学受験年表.csv";document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+  });
+  const back=$("#backToTop");window.addEventListener("scroll",()=>back.classList.toggle("visible",window.scrollY>650),{passive:true});back.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+  render();
+
+</script>
+</body>
+</html>
