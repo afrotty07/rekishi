@@ -1,0 +1,4914 @@
+{
+  "japan": [
+    {
+      "id": "j1",
+      "year": 1716,
+      "title": "享保の改革",
+      "place": "edo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j2",
+      "year": 1767,
+      "title": "田沼意次の商業重視政策",
+      "place": "edo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j3",
+      "year": 1787,
+      "title": "寛政の改革",
+      "place": "edo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j4",
+      "year": 1789,
+      "title": "棄捐令",
+      "place": "edo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j5",
+      "year": 1792,
+      "title": "ラクスマンの根室来航",
+      "place": "nemuro",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j6",
+      "year": 1808,
+      "title": "フェートン号事件",
+      "place": "nagasaki",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j7",
+      "year": 1825,
+      "title": "異国船打払令",
+      "place": "edo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j8",
+      "year": 1833,
+      "title": "天保の飢饉",
+      "place": "edo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j9",
+      "year": 1841,
+      "title": "天保の改革",
+      "place": "edo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j10",
+      "year": 1842,
+      "title": "薪水給与令への転換",
+      "place": "edo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j11",
+      "year": 1853,
+      "title": "ペリーの浦賀来航",
+      "place": "uraga",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j12",
+      "year": 1854,
+      "title": "日米和親条約",
+      "place": "yokohama",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j13",
+      "year": 1854,
+      "title": "日英約定",
+      "place": "nagasaki",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j14",
+      "year": 1855,
+      "title": "日露和親条約",
+      "place": "shimoda",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j15",
+      "year": 1858,
+      "title": "日米修好通商条約",
+      "place": "edo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j16",
+      "year": 1858,
+      "title": "安政の五カ国条約",
+      "place": "edo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j17",
+      "year": 1860,
+      "title": "万延元年遣米使節",
+      "place": "yokohama",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j18",
+      "year": 1863,
+      "title": "薩英戦争",
+      "place": "kagoshima",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j19",
+      "year": 1864,
+      "title": "四国艦隊下関砲撃事件",
+      "place": "shimonoseki",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j20",
+      "year": 1866,
+      "title": "改税約書",
+      "place": "edo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j21",
+      "year": 1868,
+      "title": "明治維新と近代国家建設",
+      "place": "kyoto",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j22",
+      "year": 1871,
+      "title": "岩倉使節団の派遣",
+      "place": "yokohama",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j23",
+      "year": 1873,
+      "title": "地租改正条例",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j24",
+      "year": 1876,
+      "title": "日朝修好条規",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j25",
+      "year": 1877,
+      "title": "西南戦争",
+      "place": "kagoshima",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j26",
+      "year": 1879,
+      "title": "琉球処分と沖縄県設置",
+      "place": "okinawa",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j27",
+      "year": 1882,
+      "title": "壬午軍乱への日本の対応",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j28",
+      "year": 1884,
+      "title": "甲申政変への日本の関与",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j29",
+      "year": 1889,
+      "title": "大日本帝国憲法公布",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j30",
+      "year": 1890,
+      "title": "帝国議会開設",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j31",
+      "year": 1894,
+      "title": "日清戦争開始",
+      "place": "hiroshima",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j32",
+      "year": 1895,
+      "title": "下関条約と台湾割譲",
+      "place": "shimonoseki",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j33",
+      "year": 1895,
+      "title": "三国干渉と遼東半島返還",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j34",
+      "year": 1899,
+      "title": "領事裁判権撤廃",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j35",
+      "year": 1900,
+      "title": "義和団事件への日本の出兵",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j36",
+      "year": 1902,
+      "title": "日英同盟締結",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j37",
+      "year": 1904,
+      "title": "日露戦争開始",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j38",
+      "year": 1905,
+      "title": "ポーツマス条約",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j39",
+      "year": 1907,
+      "title": "日米紳士協約",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j40",
+      "year": 1910,
+      "title": "韓国併合",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j41",
+      "year": 1911,
+      "title": "関税自主権回復",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j42",
+      "year": 1914,
+      "title": "日本が第一次世界大戦に参戦",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j43",
+      "year": 1915,
+      "title": "対華二十一カ条要求",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j44",
+      "year": 1918,
+      "title": "シベリア出兵",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j45",
+      "year": 1918,
+      "title": "米騒動の全国的拡大",
+      "place": "toyama",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j46",
+      "year": 1919,
+      "title": "日本がパリ講和会議に参加",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j47",
+      "year": 1919,
+      "title": "日本の朝鮮統治方針の転換",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j48",
+      "year": 1919,
+      "title": "日本の対中国政策への批判",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j49",
+      "year": 1922,
+      "title": "ワシントン海軍軍縮条約",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j50",
+      "year": 1923,
+      "title": "関東大震災",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j51",
+      "year": 1924,
+      "title": "日米間で移民問題が深刻化",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j52",
+      "year": 1925,
+      "title": "普通選挙法・治安維持法",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j53",
+      "year": 1930,
+      "title": "昭和恐慌と金解禁",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j54",
+      "year": 1931,
+      "title": "満州事変",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j55",
+      "year": 1933,
+      "title": "国際連盟脱退を通告",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j56",
+      "year": 1936,
+      "title": "日独防共協定",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j57",
+      "year": 1936,
+      "title": "二・二六事件",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j58",
+      "year": 1937,
+      "title": "日中戦争の全面化",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j59",
+      "year": 1939,
+      "title": "日本の対独ソ外交方針が動揺",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j60",
+      "year": 1940,
+      "title": "日独伊三国同盟",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j61",
+      "year": 1941,
+      "title": "太平洋戦争開戦",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j62",
+      "year": 1941,
+      "title": "真珠湾攻撃",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j63",
+      "year": 1945,
+      "title": "ポツダム宣言受諾と敗戦",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j64",
+      "year": 1945,
+      "title": "広島・長崎への原子爆弾投下",
+      "place": "hiroshima",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j65",
+      "year": 1946,
+      "title": "日本国憲法公布",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j66",
+      "year": 1947,
+      "title": "戦後の民主化と教育改革",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j67",
+      "year": 1950,
+      "title": "警察予備隊発足",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j68",
+      "year": 1950,
+      "title": "朝鮮特需による経済復興",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j69",
+      "year": 1951,
+      "title": "サンフランシスコ平和条約調印",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j70",
+      "year": 1954,
+      "title": "第五福竜丸の被曝と反核運動",
+      "place": "yaizu",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j71",
+      "year": 1956,
+      "title": "日ソ共同宣言と国交回復",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j72",
+      "year": 1956,
+      "title": "日本の国連加盟",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j73",
+      "year": 1960,
+      "title": "新日米安保条約と安保闘争",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j74",
+      "year": 1964,
+      "title": "東京オリンピック開催",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j75",
+      "year": 1965,
+      "title": "日韓基本条約と国交正常化",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j76",
+      "year": 1965,
+      "title": "ベトナム反戦運動の広がり",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j77",
+      "year": 1968,
+      "title": "小笠原諸島の日本復帰",
+      "place": "ogasawara",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j78",
+      "year": 1971,
+      "title": "沖縄返還協定の調印",
+      "place": "okinawa",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j79",
+      "year": 1972,
+      "title": "日中国交正常化",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j80",
+      "year": 1973,
+      "title": "第一次石油危機と物価高騰",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j81",
+      "year": 1977,
+      "title": "福田ドクトリンとASEAN重視",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j82",
+      "year": 1978,
+      "title": "日中平和友好条約",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j83",
+      "year": 1979,
+      "title": "日中の経済交流拡大",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j84",
+      "year": 1979,
+      "title": "日本の石油調達不安",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j85",
+      "year": 1985,
+      "title": "プラザ合意と円高",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j86",
+      "year": 1986,
+      "title": "アジアにおける日系企業の生産拡大",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j87",
+      "year": 1989,
+      "title": "天安門事件への日本の対応",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j88",
+      "year": 1992,
+      "title": "PKO協力法制定",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j89",
+      "year": 1993,
+      "title": "東京宣言と日露平和条約交渉",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j90",
+      "year": 1997,
+      "title": "日本の金融不安と銀行破綻",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j91",
+      "year": 1998,
+      "title": "日韓共同宣言（小渕・金大中）",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j92",
+      "year": 2001,
+      "title": "テロ対策特別措置法",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j93",
+      "year": 2002,
+      "title": "日朝平壌宣言",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j94",
+      "year": 2003,
+      "title": "イラク復興支援特別措置法",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j95",
+      "year": 2008,
+      "title": "リーマン・ショックと日本の景気後退",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j96",
+      "year": 2011,
+      "title": "東日本大震災と福島第一原発事故",
+      "place": "fukushima",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j97",
+      "year": 2015,
+      "title": "日本のパリ協定採択参加",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j98",
+      "year": 2016,
+      "title": "英国EU離脱への日本企業の対応",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j99",
+      "year": 2020,
+      "title": "新型コロナと日本社会の変化",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j100",
+      "year": 2021,
+      "title": "東京五輪の2021年開催",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j101",
+      "year": 2021,
+      "title": "対ミャンマー外交の課題",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j102",
+      "year": 2022,
+      "title": "対ロシア制裁とウクライナ支援",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j103",
+      "year": 2022,
+      "title": "エネルギー価格上昇",
+      "place": "tokyo",
+      "kind": "基幹年表"
+    },
+    {
+      "id": "j104",
+      "year": 2023,
+      "title": "G7広島サミット",
+      "place": "hiroshima",
+      "kind": "基幹年表"
+    }
+  ],
+  "world": [
+    {
+      "id": "w1",
+      "year": 1712,
+      "title": "サンクトペテルブルクへの遷都",
+      "place": "petersburg",
+      "region": "east",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w2",
+      "year": 1757,
+      "title": "清が欧州との貿易を広州に制限",
+      "place": "guangzhou",
+      "region": "china",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w3",
+      "year": 1776,
+      "title": "アメリカ独立宣言",
+      "place": "philadelphia",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w4",
+      "year": 1789,
+      "title": "フランス革命",
+      "place": "paris",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w5",
+      "year": 1792,
+      "title": "ロシアの対日通商交渉",
+      "place": "petersburg",
+      "region": "east",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w6",
+      "year": 1803,
+      "title": "ナポレオン戦争と英蘭の海上対立",
+      "place": "london",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w7",
+      "year": 1819,
+      "title": "英国がシンガポールを交易拠点化",
+      "place": "singapore",
+      "region": "seasia",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w8",
+      "year": 1823,
+      "title": "モンロー宣言",
+      "place": "washington",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w9",
+      "year": 1830,
+      "title": "英国の工業化と都市化の進展",
+      "place": "manchester",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w10",
+      "year": 1839,
+      "title": "オスマン帝国のタンジマート開始",
+      "place": "istanbul",
+      "region": "westasia",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w11",
+      "year": 1840,
+      "title": "アヘン戦争の勃発",
+      "place": "guangzhou",
+      "region": "china",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w12",
+      "year": 1842,
+      "title": "南京条約と清の開港",
+      "place": "nanjing",
+      "region": "china",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w13",
+      "year": 1848,
+      "title": "カリフォルニア金鉱発見と太平洋交易拡大",
+      "place": "sanfrancisco",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w14",
+      "year": 1853,
+      "title": "米国政府による対日開国要求",
+      "place": "washington",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w15",
+      "year": 1854,
+      "title": "ペリーの再来航と交渉",
+      "place": "washington",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w16",
+      "year": 1854,
+      "title": "英国の東アジア海軍活動",
+      "place": "london",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w17",
+      "year": 1853,
+      "title": "プチャーチンの来航と外交交渉",
+      "place": "petersburg",
+      "region": "east",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w18",
+      "year": 1856,
+      "title": "アロー戦争と清への列強圧力",
+      "place": "guangzhou",
+      "region": "china",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w19",
+      "year": 1858,
+      "title": "ハリスによる米国の通商条約交渉",
+      "place": "washington",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w20",
+      "year": 1858,
+      "title": "天津条約と清の開港拡大",
+      "place": "tianjin",
+      "region": "china",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w21",
+      "year": 1860,
+      "title": "米国で条約批准書を交換",
+      "place": "washington",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w22",
+      "year": 1862,
+      "title": "生麦事件への英国の賠償要求",
+      "place": "london",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w23",
+      "year": 1864,
+      "title": "英仏米蘭の連合艦隊",
+      "place": "london",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w24",
+      "year": 1866,
+      "title": "欧米による関税改訂要求",
+      "place": "london",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w25",
+      "year": 1861,
+      "title": "イタリア王国成立",
+      "place": "rome",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w26",
+      "year": 1851,
+      "title": "ロンドン第1回万国博覧会",
+      "place": "london",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w27",
+      "year": 1869,
+      "title": "スエズ運河の開通",
+      "place": "suez",
+      "region": "westasia",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w28",
+      "year": 1800,
+      "title": "英国の産業革命と財政国家の発展",
+      "place": "manchester",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w29",
+      "year": 1876,
+      "title": "朝鮮王朝への日本の開港圧力",
+      "place": "seoul",
+      "region": "korea",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w30",
+      "year": 1877,
+      "title": "英国女王がインド皇帝となる",
+      "place": "delhi",
+      "region": "seasia",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w31",
+      "year": 1884,
+      "title": "ベルリン会議とアフリカ分割",
+      "place": "berlin",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w32",
+      "year": 1882,
+      "title": "朝鮮で壬午軍乱",
+      "place": "seoul",
+      "region": "korea",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w33",
+      "year": 1884,
+      "title": "朝鮮で甲申政変",
+      "place": "seoul",
+      "region": "korea",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w34",
+      "year": 1871,
+      "title": "ドイツ帝国の成立",
+      "place": "berlin",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w35",
+      "year": 1880,
+      "title": "欧州の議会政治の発展",
+      "place": "london",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w36",
+      "year": 1894,
+      "title": "朝鮮の甲午農民戦争",
+      "place": "seoul",
+      "region": "korea",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w37",
+      "year": 1895,
+      "title": "清と日本が下関条約を締結",
+      "place": "beijing",
+      "region": "china",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w38",
+      "year": 1895,
+      "title": "ロシア・ドイツ・フランスの三国干渉",
+      "place": "petersburg",
+      "region": "east",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w39",
+      "year": 1894,
+      "title": "英国との日英通商航海条約調印",
+      "place": "london",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w40",
+      "year": 1900,
+      "title": "清の義和団事件",
+      "place": "beijing",
+      "region": "china",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w41",
+      "year": 1898,
+      "title": "ロシアの旅順・大連租借",
+      "place": "portarthur",
+      "region": "east",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w42",
+      "year": 1902,
+      "title": "英国と日本の同盟交渉",
+      "place": "london",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w43",
+      "year": 1900,
+      "title": "ロシア軍の満州進出",
+      "place": "harbin",
+      "region": "east",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w44",
+      "year": 1905,
+      "title": "米大統領ローズヴェルトの講和仲介",
+      "place": "washington",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w45",
+      "year": 1907,
+      "title": "米国の日本人移民制限運動",
+      "place": "sanfrancisco",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w46",
+      "year": 1910,
+      "title": "大韓帝国が日本に併合される",
+      "place": "seoul",
+      "region": "korea",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w47",
+      "year": 1911,
+      "title": "日米通商航海条約改正",
+      "place": "washington",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w48",
+      "year": 1914,
+      "title": "サラエボ事件と第一次世界大戦",
+      "place": "sarajevo",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w49",
+      "year": 1914,
+      "title": "欧州列強が大戦に集中",
+      "place": "london",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w50",
+      "year": 1915,
+      "title": "中国の袁世凱政権",
+      "place": "beijing",
+      "region": "china",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w51",
+      "year": 1917,
+      "title": "ロシア革命とソビエト政権成立",
+      "place": "petersburg",
+      "region": "east",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w52",
+      "year": 1914,
+      "title": "第一次世界大戦と物価上昇",
+      "place": "london",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w53",
+      "year": 1919,
+      "title": "パリ講和会議と国際連盟構想",
+      "place": "paris",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w54",
+      "year": 1919,
+      "title": "朝鮮の三・一独立運動",
+      "place": "seoul",
+      "region": "korea",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w55",
+      "year": 1919,
+      "title": "中国の五・四運動",
+      "place": "beijing",
+      "region": "china",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w56",
+      "year": 1921,
+      "title": "ワシントン会議",
+      "place": "washington",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w57",
+      "year": 1923,
+      "title": "トルコ共和国成立",
+      "place": "ankara",
+      "region": "westasia",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w58",
+      "year": 1924,
+      "title": "米国移民法で日本人移民を排除",
+      "place": "washington",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w59",
+      "year": 1919,
+      "title": "ヴァイマル憲法と男女普通選挙",
+      "place": "berlin",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w60",
+      "year": 1929,
+      "title": "米国の株価暴落と世界恐慌",
+      "place": "newyork",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w61",
+      "year": 1931,
+      "title": "中国東北部の柳条湖事件",
+      "place": "shenyang",
+      "region": "china",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w62",
+      "year": 1932,
+      "title": "リットン調査団の報告",
+      "place": "geneva",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w63",
+      "year": 1933,
+      "title": "ドイツでナチ党が政権掌握",
+      "place": "berlin",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w64",
+      "year": 1936,
+      "title": "スペイン内戦開始",
+      "place": "madrid",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w65",
+      "year": 1937,
+      "title": "盧溝橋事件と中国の抗戦拡大",
+      "place": "beijing",
+      "region": "china",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w66",
+      "year": 1939,
+      "title": "独ソ不可侵条約",
+      "place": "moscow",
+      "region": "east",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w67",
+      "year": 1939,
+      "title": "ドイツのポーランド侵攻と欧州戦争",
+      "place": "berlin",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w68",
+      "year": 1941,
+      "title": "米国による対日石油輸出停止",
+      "place": "washington",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w69",
+      "year": 1941,
+      "title": "ハワイ真珠湾への攻撃",
+      "place": "honolulu",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w70",
+      "year": 1945,
+      "title": "連合国のポツダム宣言",
+      "place": "potsdam",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w71",
+      "year": 1945,
+      "title": "ソ連の対日参戦",
+      "place": "moscow",
+      "region": "east",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w72",
+      "year": 1945,
+      "title": "米国による原子爆弾投下",
+      "place": "washington",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w73",
+      "year": 1945,
+      "title": "GHQによる日本占領開始",
+      "place": "washington",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w74",
+      "year": 1947,
+      "title": "米国のトルーマン・ドクトリン",
+      "place": "washington",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w75",
+      "year": 1950,
+      "title": "朝鮮戦争勃発",
+      "place": "seoul",
+      "region": "korea",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w76",
+      "year": 1951,
+      "title": "サンフランシスコ講和会議",
+      "place": "sanfrancisco",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w77",
+      "year": 1954,
+      "title": "米国のビキニ環礁水爆実験",
+      "place": "bikini",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w78",
+      "year": 1956,
+      "title": "ソ連との国交回復交渉",
+      "place": "moscow",
+      "region": "east",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w79",
+      "year": 1945,
+      "title": "国際連合の創設",
+      "place": "newyork",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w80",
+      "year": 1950,
+      "title": "冷戦下の米軍による東アジア展開",
+      "place": "washington",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w81",
+      "year": 1958,
+      "title": "ヨーロッパ経済共同体（EEC）発足",
+      "place": "brussels",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w82",
+      "year": 1965,
+      "title": "韓国との国交正常化交渉",
+      "place": "seoul",
+      "region": "korea",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w83",
+      "year": 1965,
+      "title": "米軍のベトナム戦争介入拡大",
+      "place": "hanoi",
+      "region": "seasia",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w84",
+      "year": 1968,
+      "title": "米国が小笠原諸島の施政権を返還",
+      "place": "washington",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w85",
+      "year": 1969,
+      "title": "ニクソン政権の対外政策転換",
+      "place": "washington",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w86",
+      "year": 1971,
+      "title": "中国の国連代表権回復",
+      "place": "newyork",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w87",
+      "year": 1972,
+      "title": "ニクソン米大統領の訪中",
+      "place": "beijing",
+      "region": "china",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w88",
+      "year": 1973,
+      "title": "第四次中東戦争と石油供給制限",
+      "place": "cairo",
+      "region": "westasia",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w89",
+      "year": 1967,
+      "title": "ASEANの成立",
+      "place": "bangkok",
+      "region": "seasia",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w90",
+      "year": 1976,
+      "title": "中国で毛沢東が死去",
+      "place": "beijing",
+      "region": "china",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w91",
+      "year": 1978,
+      "title": "中国で改革開放政策開始",
+      "place": "beijing",
+      "region": "china",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w92",
+      "year": 1979,
+      "title": "イラン革命と原油供給不安",
+      "place": "tehran",
+      "region": "westasia",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w93",
+      "year": 1985,
+      "title": "主要5カ国によるプラザ合意",
+      "place": "newyork",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w94",
+      "year": 1986,
+      "title": "ベトナムのドイモイ政策",
+      "place": "hanoi",
+      "region": "seasia",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w95",
+      "year": 1989,
+      "title": "中国の天安門事件",
+      "place": "beijing",
+      "region": "china",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w96",
+      "year": 1991,
+      "title": "湾岸戦争と国際貢献への議論",
+      "place": "kuwait",
+      "region": "westasia",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w97",
+      "year": 1989,
+      "title": "ベルリンの壁崩壊と冷戦終結",
+      "place": "berlin",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w98",
+      "year": 1991,
+      "title": "ソ連崩壊とロシア連邦成立",
+      "place": "moscow",
+      "region": "east",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w99",
+      "year": 1997,
+      "title": "アジア通貨危機",
+      "place": "bangkok",
+      "region": "seasia",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w100",
+      "year": 1998,
+      "title": "韓国金大中政権との首脳外交",
+      "place": "seoul",
+      "region": "korea",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w101",
+      "year": 2001,
+      "title": "米国同時多発テロ",
+      "place": "newyork",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w102",
+      "year": 2002,
+      "title": "平壌での日朝首脳会談",
+      "place": "pyongyang",
+      "region": "korea",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w103",
+      "year": 2003,
+      "title": "米国などによるイラク戦争",
+      "place": "baghdad",
+      "region": "westasia",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w104",
+      "year": 2008,
+      "title": "米国発の金融危機",
+      "place": "newyork",
+      "region": "america",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w105",
+      "year": 2011,
+      "title": "ドイツの脱原発政策転換",
+      "place": "berlin",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w106",
+      "year": 2015,
+      "title": "COP21でパリ協定採択",
+      "place": "paris",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w107",
+      "year": 2016,
+      "title": "英国のEU離脱国民投票",
+      "place": "london",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w108",
+      "year": 2020,
+      "title": "新型コロナ感染症の世界的流行",
+      "place": "geneva",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w109",
+      "year": 2020,
+      "title": "感染症流行による国際大会延期",
+      "place": "geneva",
+      "region": "west",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w110",
+      "year": 2021,
+      "title": "ミャンマーの軍事クーデタ",
+      "place": "yangon",
+      "region": "seasia",
+      "kind": "関連する世界史"
+    },
+    {
+      "id": "w111",
+      "year": 2022,
+      "title": "ロシアによるウクライナ全面侵攻",
+      "place": "kyiv",
+      "region": "east",
+      "kind": "関連する世界史"
+    }
+  ],
+  "links": [
+    {
+      "id": "l1",
+      "j": "j1",
+      "w": "w1",
+      "kind": "compare",
+      "theme": "政治・制度",
+      "explain": "ロシアの国家主導の改革と、幕府の財政改革を比較する。同じ時期の国家再建策だが直接の因果関係はない。",
+      "year": 1716
+    },
+    {
+      "id": "l2",
+      "j": "j2",
+      "w": "w2",
+      "kind": "compare",
+      "theme": "経済・産業",
+      "explain": "清では広州、日本では長崎などで管理された交易が続く。東アジアの対外貿易政策を比較する。",
+      "year": 1767
+    },
+    {
+      "id": "l3",
+      "j": "j3",
+      "w": "w3",
+      "kind": "compare",
+      "theme": "政治・制度",
+      "explain": "米国は独立共和国を形成し、幕府は秩序の回復をめざした。政治改革の方向を比較する。",
+      "year": 1787
+    },
+    {
+      "id": "l4",
+      "j": "j4",
+      "w": "w4",
+      "kind": "compare",
+      "theme": "社会・思想",
+      "explain": "フランスでは身分制と政治的権利が争われ、日本では旗本・御家人の債務整理が行われた。同年だが因果関係はない。",
+      "year": 1789
+    },
+    {
+      "id": "l5",
+      "j": "j5",
+      "w": "w5",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "北太平洋へのロシア進出が日本との接触を生み、漂流民送還を伴う通商要求につながった。",
+      "year": 1792
+    },
+    {
+      "id": "l6",
+      "j": "j6",
+      "w": "w6",
+      "kind": "background",
+      "theme": "外交・交易",
+      "explain": "欧州での英仏戦争とオランダをめぐる海軍活動がアジアに波及し、英国軍艦の長崎侵入の背景となった。",
+      "year": 1808
+    },
+    {
+      "id": "l7",
+      "j": "j7",
+      "w": "w7",
+      "kind": "background",
+      "theme": "外交・交易",
+      "explain": "英国などのアジア航路拡大と外国船接近が幕府の海防不安を強めた。ただし、この出来事だけが発令原因ではない。",
+      "year": 1825
+    },
+    {
+      "id": "l8",
+      "j": "j7",
+      "w": "w8",
+      "kind": "compare",
+      "theme": "政治・制度",
+      "explain": "米国は米州への欧州干渉に反対し、日本の幕府は外国船排除を強めた。対外政策の違いを考える。",
+      "year": 1825
+    },
+    {
+      "id": "l9",
+      "j": "j8",
+      "w": "w9",
+      "kind": "compare",
+      "theme": "経済・産業",
+      "explain": "日本の農村社会では凶作が深刻化した一方、英国では工業化が進んだ。社会構造の違いを比較する。",
+      "year": 1833
+    },
+    {
+      "id": "l10",
+      "j": "j9",
+      "w": "w10",
+      "kind": "compare",
+      "theme": "政治・制度",
+      "explain": "幕府とオスマン帝国が同時代に統治改革を進めた。目的と制度の違いを考える比較で、直接の影響は示さない。",
+      "year": 1841
+    },
+    {
+      "id": "l11",
+      "j": "j10",
+      "w": "w11",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "清が英国に敗れる情報が幕府に衝撃を与え、外国船への対応を打払令から薪水給与へ転換する契機になった。",
+      "year": 1842
+    },
+    {
+      "id": "l12",
+      "j": "j10",
+      "w": "w12",
+      "kind": "background",
+      "theme": "外交・交易",
+      "explain": "清の開港と不平等条約は、日本が欧米列強の軍事力を意識する国際的な背景となった。",
+      "year": 1842
+    },
+    {
+      "id": "l13",
+      "j": "j11",
+      "w": "w13",
+      "kind": "background",
+      "theme": "外交・交易",
+      "explain": "米国の太平洋進出・捕鯨船の寄港需要・対中国貿易などが日本への開国要求の背景となった。",
+      "year": 1853
+    },
+    {
+      "id": "l14",
+      "j": "j11",
+      "w": "w14",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "米国政府の政策によってペリー艦隊が派遣され、幕府は国書を受け取った。日本外交への直接的な働きかけ。",
+      "year": 1853
+    },
+    {
+      "id": "l15",
+      "j": "j12",
+      "w": "w15",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "米国の要求を受け、下田・箱館の開港などを約束した。1858年の通商条約とは別。",
+      "year": 1854
+    },
+    {
+      "id": "l16",
+      "j": "j13",
+      "w": "w16",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "クリミア戦争期の英国艦隊の活動を背景に、英国船の寄港を定める約定が結ばれた。",
+      "year": 1854
+    },
+    {
+      "id": "l17",
+      "j": "j14",
+      "w": "w17",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "ロシア使節の来航を経て日露和親条約を締結した。択捉・得撫間を国境とし、樺太の境界は未定とした。",
+      "year": 1855
+    },
+    {
+      "id": "l18",
+      "j": "j15",
+      "w": "w18",
+      "kind": "background",
+      "theme": "外交・交易",
+      "explain": "清での列強の武力行使は幕府が通商交渉を判断する際の国際環境となった。",
+      "year": 1858
+    },
+    {
+      "id": "l19",
+      "j": "j15",
+      "w": "w19",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "条約は領事裁判権など不平等な条項を含み、国内で勅許問題・安政の大獄をめぐる対立が激化した。",
+      "year": 1858
+    },
+    {
+      "id": "l20",
+      "j": "j16",
+      "w": "w20",
+      "kind": "background",
+      "theme": "外交・交易",
+      "explain": "日本と清が同じ時期に欧米との不平等条約体制に組み込まれた。条約内容と国際環境を比べる。",
+      "year": 1858
+    },
+    {
+      "id": "l21",
+      "j": "j17",
+      "w": "w21",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "条約の批准書交換のため使節が渡米。咸臨丸と公式使節の乗船を区別して覚える。",
+      "year": 1860
+    },
+    {
+      "id": "l22",
+      "j": "j18",
+      "w": "w22",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "英国側の要求と薩摩藩の対応が鹿児島湾の交戦に発展。戦後は薩摩と英国の接近にもつながった。",
+      "year": 1863
+    },
+    {
+      "id": "l23",
+      "j": "j19",
+      "w": "w23",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "長州藩の外国船砲撃に対する列強の軍事行動で、攘夷の実行可能性が揺らいだ。",
+      "year": 1864
+    },
+    {
+      "id": "l24",
+      "j": "j20",
+      "w": "w24",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "英仏米蘭と幕府が関税率を改定し、関税自主権の回復は後の課題として残った。",
+      "year": 1866
+    },
+    {
+      "id": "l25",
+      "j": "j21",
+      "w": "w25",
+      "kind": "compare",
+      "theme": "政治・制度",
+      "explain": "イタリアの国民国家形成と明治維新を比較し、中央集権・国民統合の課題の共通点と差異を考える。",
+      "year": 1868
+    },
+    {
+      "id": "l26",
+      "j": "j22",
+      "w": "w26",
+      "kind": "background",
+      "theme": "経済・産業",
+      "explain": "欧米の工業化と技術水準は、明治政府が制度・産業の視察を重視する背景となった。",
+      "year": 1871
+    },
+    {
+      "id": "l27",
+      "j": "j22",
+      "w": "w27",
+      "kind": "background",
+      "theme": "外交・交易",
+      "explain": "欧州とアジアを結ぶ海上交通の短縮は、使節団の欧米視察や世界貿易の条件となった。",
+      "year": 1871
+    },
+    {
+      "id": "l28",
+      "j": "j23",
+      "w": "w28",
+      "kind": "background",
+      "theme": "経済・産業",
+      "explain": "欧米の近代国家の財政制度を参考に、政府は税を地価基準の金納に改めた。特定の英国法の直接移植ではない。",
+      "year": 1873
+    },
+    {
+      "id": "l29",
+      "j": "j24",
+      "w": "w29",
+      "kind": "outbound",
+      "theme": "外交・交易",
+      "explain": "日本が朝鮮に開港などを認めさせる不平等条約を締結。日本から相手地域へ作用した例。",
+      "year": 1876
+    },
+    {
+      "id": "l30",
+      "j": "j25",
+      "w": "w30",
+      "kind": "compare",
+      "theme": "戦争・国際秩序",
+      "explain": "日本では士族反乱、英国では帝国的支配の象徴が強化された。国家形成の違いを比べる。",
+      "year": 1877
+    },
+    {
+      "id": "l31",
+      "j": "j26",
+      "w": "w31",
+      "kind": "compare",
+      "theme": "戦争・国際秩序",
+      "explain": "日本の琉球編入と列強のアフリカ分割を同じ時代の領域支配として比較。ただし背景は異なる。",
+      "year": 1879
+    },
+    {
+      "id": "l32",
+      "j": "j27",
+      "w": "w32",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "朝鮮での蜂起・日本公使館襲撃が日本の軍事介入や条約締結につながり、清との競合が深まった。",
+      "year": 1882
+    },
+    {
+      "id": "l33",
+      "j": "j28",
+      "w": "w33",
+      "kind": "direct",
+      "theme": "政治・制度",
+      "explain": "朝鮮急進改革派の政変に日本公使館が関与し、清軍の介入で失敗。天津条約の背景となる。",
+      "year": 1884
+    },
+    {
+      "id": "l34",
+      "j": "j29",
+      "w": "w34",
+      "kind": "background",
+      "theme": "政治・制度",
+      "explain": "伊藤博文らはドイツ・プロイセンの憲法・国家制度を参照した。単純な複製ではない。",
+      "year": 1889
+    },
+    {
+      "id": "l35",
+      "j": "j30",
+      "w": "w35",
+      "kind": "background",
+      "theme": "政治・制度",
+      "explain": "明治政府が欧州の政治制度を調査した結果、憲法施行と議会開設へ至る。参照国は一国だけではない。",
+      "year": 1890
+    },
+    {
+      "id": "l36",
+      "j": "j31",
+      "w": "w36",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "朝鮮の農民運動と清・日本の出兵を契機に日清戦争が始まった。長期の日清対立も背景にある。",
+      "year": 1894
+    },
+    {
+      "id": "l37",
+      "j": "j32",
+      "w": "w37",
+      "kind": "outbound",
+      "theme": "戦争・国際秩序",
+      "explain": "日清戦争の結果、清が台湾などを日本へ割譲した。日本の対外拡張が中国側へ影響した。",
+      "year": 1895
+    },
+    {
+      "id": "l38",
+      "j": "j33",
+      "w": "w38",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "三国の外交的圧力により日本は遼東半島返還に応じ、対露警戒が強まった。",
+      "year": 1895
+    },
+    {
+      "id": "l39",
+      "j": "j34",
+      "w": "w39",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "1894年に調印した改正条約が1899年に発効し領事裁判権が撤廃された。調印と実施年を区別する。",
+      "year": 1899
+    },
+    {
+      "id": "l40",
+      "j": "j35",
+      "w": "w40",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "列強は北京へ軍隊を派遣し、日本も連合軍に参加。東アジアの勢力争いが軍事行動へつながった。",
+      "year": 1900
+    },
+    {
+      "id": "l41",
+      "j": "j36",
+      "w": "w41",
+      "kind": "background",
+      "theme": "戦争・国際秩序",
+      "explain": "ロシアの満州・朝鮮方面への進出に対抗する国際政策として日英同盟が結ばれた。",
+      "year": 1902
+    },
+    {
+      "id": "l42",
+      "j": "j36",
+      "w": "w42",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "ロシアへの牽制を背景に結んだ同盟が日露戦争時の外交環境に影響した。",
+      "year": 1902
+    },
+    {
+      "id": "l43",
+      "j": "j37",
+      "w": "w43",
+      "kind": "background",
+      "theme": "戦争・国際秩序",
+      "explain": "満州・朝鮮をめぐる日露の権益対立が戦争に至った。日本側の政策判断も要因に含まれる。",
+      "year": 1904
+    },
+    {
+      "id": "l44",
+      "j": "j38",
+      "w": "w44",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "米国の仲介で講和し、南樺太や満州利権などを得たが賠償金は得られなかった。",
+      "year": 1905
+    },
+    {
+      "id": "l45",
+      "j": "j39",
+      "w": "w45",
+      "kind": "direct",
+      "theme": "社会・思想",
+      "explain": "米西海岸の排日運動などを受けて日米が移民制限を取り決めた。",
+      "year": 1907
+    },
+    {
+      "id": "l46",
+      "j": "j40",
+      "w": "w46",
+      "kind": "outbound",
+      "theme": "戦争・国際秩序",
+      "explain": "日本が大韓帝国を植民地化し、朝鮮の主権が失われた。日本から朝鮮へ及んだ支配を示す。",
+      "year": 1910
+    },
+    {
+      "id": "l47",
+      "j": "j41",
+      "w": "w47",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "日米通商航海条約改正などにより関税自主権を回復した。小村寿太郎と関連づける。",
+      "year": 1911
+    },
+    {
+      "id": "l48",
+      "j": "j42",
+      "w": "w48",
+      "kind": "chain",
+      "theme": "戦争・国際秩序",
+      "explain": "欧州発の戦争が日英同盟を介して東アジアにも波及。日本は対独宣戦し青島を攻撃した。",
+      "year": 1914
+    },
+    {
+      "id": "l49",
+      "j": "j43",
+      "w": "w49",
+      "kind": "background",
+      "theme": "外交・交易",
+      "explain": "欧州の大戦で列強の関心が分散するなか日本は中国への要求を強めた。日本政府の独自の政策判断でもある。",
+      "year": 1915
+    },
+    {
+      "id": "l50",
+      "j": "j43",
+      "w": "w50",
+      "kind": "outbound",
+      "theme": "外交・交易",
+      "explain": "日本が袁世凱政権へ二十一カ条を要求し、中国の主権をめぐる反発が広がった。",
+      "year": 1915
+    },
+    {
+      "id": "l51",
+      "j": "j44",
+      "w": "w51",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "ロシア内戦への列強の干渉の一環として日本が出兵した。日本軍の活動は長期化した。",
+      "year": 1918
+    },
+    {
+      "id": "l52",
+      "j": "j45",
+      "w": "w52",
+      "kind": "chain",
+      "theme": "経済・産業",
+      "explain": "世界大戦期の景気や物価高の中で米価が急騰し、日本では米騒動が広がった。国内流通も要因となった。",
+      "year": 1918
+    },
+    {
+      "id": "l53",
+      "j": "j46",
+      "w": "w53",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "日本は戦勝国として山東問題や人種的差別撤廃提案をめぐり戦後秩序形成に関わった。",
+      "year": 1919
+    },
+    {
+      "id": "l54",
+      "j": "j47",
+      "w": "w54",
+      "kind": "direct",
+      "theme": "社会・思想",
+      "explain": "独立運動と日本側の弾圧を経て総督府は統治方針を部分的に変更したが、植民地支配は続いた。",
+      "year": 1919
+    },
+    {
+      "id": "l55",
+      "j": "j48",
+      "w": "w55",
+      "kind": "direct",
+      "theme": "社会・思想",
+      "explain": "パリ講和会議の山東問題などを背景に反日・反帝国主義運動が広がり、日中関係に影響した。",
+      "year": 1919
+    },
+    {
+      "id": "l56",
+      "j": "j49",
+      "w": "w56",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "米国主導の会議で軍縮・太平洋秩序を協議。日本は主力艦の保有比率を制限された。",
+      "year": 1922
+    },
+    {
+      "id": "l57",
+      "j": "j50",
+      "w": "w57",
+      "kind": "compare",
+      "theme": "社会・思想",
+      "explain": "日本の大災害とトルコの共和国成立が同じ年に起こった。因果関係のない同時代の出来事として区別する。",
+      "year": 1923
+    },
+    {
+      "id": "l58",
+      "j": "j51",
+      "w": "w58",
+      "kind": "direct",
+      "theme": "社会・思想",
+      "explain": "米国での日本人移民排除が日本の外交・世論に強い反発を生んだ。",
+      "year": 1924
+    },
+    {
+      "id": "l59",
+      "j": "j52",
+      "w": "w59",
+      "kind": "compare",
+      "theme": "政治・制度",
+      "explain": "日本では男子普通選挙と政治活動統制が同年に進んだ。ドイツなどの大衆政治の展開と比較する。",
+      "year": 1925
+    },
+    {
+      "id": "l60",
+      "j": "j53",
+      "w": "w60",
+      "kind": "direct",
+      "theme": "経済・産業",
+      "explain": "世界恐慌に金解禁・円高などの国内要因が重なり、日本の輸出・企業・農村が打撃を受けた。",
+      "year": 1930
+    },
+    {
+      "id": "l61",
+      "j": "j54",
+      "w": "w61",
+      "kind": "outbound",
+      "theme": "戦争・国際秩序",
+      "explain": "関東軍が南満州鉄道爆破を口実に軍事行動を拡大した。日本の軍事行動が中国へ及んだ事例。",
+      "year": 1931
+    },
+    {
+      "id": "l62",
+      "j": "j55",
+      "w": "w62",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "満州事変に関する国際連盟の勧告を日本が受け入れず脱退を通告した。効力発生は1935年。",
+      "year": 1933
+    },
+    {
+      "id": "l63",
+      "j": "j56",
+      "w": "w63",
+      "kind": "background",
+      "theme": "戦争・国際秩序",
+      "explain": "ドイツの反共政策と日本の対ソ警戒が接近し、防共協定につながった。",
+      "year": 1936
+    },
+    {
+      "id": "l64",
+      "j": "j57",
+      "w": "w64",
+      "kind": "compare",
+      "theme": "政治・制度",
+      "explain": "日本の青年将校のクーデタ未遂とスペイン内戦を、戦間期の政治的対立として比較。直接の因果はない。",
+      "year": 1936
+    },
+    {
+      "id": "l65",
+      "j": "j58",
+      "w": "w65",
+      "kind": "outbound",
+      "theme": "戦争・国際秩序",
+      "explain": "盧溝橋事件後、日本と中国の戦闘が拡大し、中国社会に甚大な被害を与えた。",
+      "year": 1937
+    },
+    {
+      "id": "l66",
+      "j": "j59",
+      "w": "w66",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "防共協定の相手ドイツがソ連と不可侵条約を結び、日本の外交構想が動揺し平沼内閣が総辞職した。",
+      "year": 1939
+    },
+    {
+      "id": "l67",
+      "j": "j60",
+      "w": "w67",
+      "kind": "background",
+      "theme": "戦争・国際秩序",
+      "explain": "欧州戦争の拡大と日本の対米英政策が結びつき三国同盟が成立した。日本側の政策判断も重要。",
+      "year": 1940
+    },
+    {
+      "id": "l68",
+      "j": "j61",
+      "w": "w68",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "日本の対外軍事行動に対する制裁が日米交渉を緊迫させた。開戦には複数の要因がある。",
+      "year": 1941
+    },
+    {
+      "id": "l69",
+      "j": "j62",
+      "w": "w69",
+      "kind": "outbound",
+      "theme": "戦争・国際秩序",
+      "explain": "日本海軍が真珠湾を攻撃し米国との戦争が本格化。日本時間と現地時間の差にも注意。",
+      "year": 1941
+    },
+    {
+      "id": "l70",
+      "j": "j63",
+      "w": "w70",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "連合国が示した降伏条件を日本が受諾し、8月15日に終戦の詔書が放送された。降伏文書署名は9月2日。",
+      "year": 1945
+    },
+    {
+      "id": "l71",
+      "j": "j63",
+      "w": "w71",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "ソ連は8月8日に対日宣戦して翌9日に軍事行動を開始し、日本の敗戦決定をめぐる状況を変化させた。",
+      "year": 1945
+    },
+    {
+      "id": "l72",
+      "j": "j64",
+      "w": "w72",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "米軍が広島に8月6日、長崎に9日に原爆を投下。敗戦は軍事・政治の複数要因と合わせて理解する。",
+      "year": 1945
+    },
+    {
+      "id": "l73",
+      "j": "j65",
+      "w": "w73",
+      "kind": "direct",
+      "theme": "政治・制度",
+      "explain": "GHQの占領改革と日本側の審議のもと新憲法が成立した。公布1946年、施行1947年。",
+      "year": 1946
+    },
+    {
+      "id": "l74",
+      "j": "j66",
+      "w": "w74",
+      "kind": "background",
+      "theme": "政治・制度",
+      "explain": "冷戦の形成が占領政策を変化させる背景となった。教育基本法などは民主化改革の一環として理解する。",
+      "year": 1947
+    },
+    {
+      "id": "l75",
+      "j": "j67",
+      "w": "w75",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "朝鮮戦争による在日米軍の動きに対応して、日本で警察予備隊が設置された。",
+      "year": 1950
+    },
+    {
+      "id": "l76",
+      "j": "j68",
+      "w": "w75",
+      "kind": "direct",
+      "theme": "経済・産業",
+      "explain": "朝鮮戦争中の米軍などからの物資・サービス発注が日本の生産・経済復興を後押しした。",
+      "year": 1950
+    },
+    {
+      "id": "l77",
+      "j": "j69",
+      "w": "w76",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "講和会議で日本が条約に署名し、1952年に発効した。旧日米安全保障条約とともに押さえる。",
+      "year": 1951
+    },
+    {
+      "id": "l78",
+      "j": "j70",
+      "w": "w77",
+      "kind": "direct",
+      "theme": "環境・災害",
+      "explain": "米国の水爆実験による放射性降下物で第五福竜丸の乗組員らが被曝し、日本で反核運動が広がった。",
+      "year": 1954
+    },
+    {
+      "id": "l79",
+      "j": "j71",
+      "w": "w78",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "日ソが戦争状態を終結し国交を回復したが、平和条約は未締結。国連加盟も同年。",
+      "year": 1956
+    },
+    {
+      "id": "l80",
+      "j": "j72",
+      "w": "w79",
+      "kind": "background",
+      "theme": "外交・交易",
+      "explain": "戦後国際連合への加盟は日本の国際社会への復帰を示す。日ソ国交回復が加盟に重要だった。",
+      "year": 1956
+    },
+    {
+      "id": "l81",
+      "j": "j73",
+      "w": "w80",
+      "kind": "background",
+      "theme": "戦争・国際秩序",
+      "explain": "冷戦の安全保障環境で日米安保体制が再編され、日本では大規模な反対運動が起こった。",
+      "year": 1960
+    },
+    {
+      "id": "l82",
+      "j": "j74",
+      "w": "w81",
+      "kind": "compare",
+      "theme": "経済・産業",
+      "explain": "戦後経済成長期、日本は五輪を開催し、西欧では経済統合が進んだ。因果関係のない比較。",
+      "year": 1964
+    },
+    {
+      "id": "l83",
+      "j": "j75",
+      "w": "w82",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "日韓基本条約などにより国交が正常化したが、歴史認識・補償などの問題は残った。",
+      "year": 1965
+    },
+    {
+      "id": "l84",
+      "j": "j76",
+      "w": "w83",
+      "kind": "direct",
+      "theme": "社会・思想",
+      "explain": "ベトナム戦争の拡大と在日米軍基地の使用が日本の反戦運動の背景となった。",
+      "year": 1965
+    },
+    {
+      "id": "l85",
+      "j": "j77",
+      "w": "w84",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "米国施政権下にあった小笠原諸島が日本に復帰した。沖縄は1972年。",
+      "year": 1968
+    },
+    {
+      "id": "l86",
+      "j": "j78",
+      "w": "w85",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "日米首脳間の交渉を経て1971年に返還協定、1972年に沖縄の施政権返還が実現した。",
+      "year": 1971
+    },
+    {
+      "id": "l87",
+      "j": "j79",
+      "w": "w86",
+      "kind": "background",
+      "theme": "外交・交易",
+      "explain": "国連代表権の変更など国際環境の変化が日本の対中国外交転換を後押しした。",
+      "year": 1972
+    },
+    {
+      "id": "l88",
+      "j": "j79",
+      "w": "w87",
+      "kind": "chain",
+      "theme": "外交・交易",
+      "explain": "米中接近が日本政府の中国外交見直しの大きな契機となり、田中内閣の国交正常化につながった。",
+      "year": 1972
+    },
+    {
+      "id": "l89",
+      "j": "j80",
+      "w": "w88",
+      "kind": "direct",
+      "theme": "経済・産業",
+      "explain": "中東情勢による石油供給制限・価格上昇が日本で石油不足やインフレを招き、省エネルギーを促した。",
+      "year": 1973
+    },
+    {
+      "id": "l90",
+      "j": "j81",
+      "w": "w89",
+      "kind": "background",
+      "theme": "外交・交易",
+      "explain": "東南アジア諸国連合の形成・成長を背景に、日本が東南アジアとの信頼関係と協力を重視した。",
+      "year": 1977
+    },
+    {
+      "id": "l91",
+      "j": "j82",
+      "w": "w90",
+      "kind": "background",
+      "theme": "外交・交易",
+      "explain": "中国の指導部交代と日中関係の進展のなかで条約を締結した。改革開放は1978年末。",
+      "year": 1978
+    },
+    {
+      "id": "l92",
+      "j": "j83",
+      "w": "w91",
+      "kind": "chain",
+      "theme": "経済・産業",
+      "explain": "中国の改革開放は日中間の貿易・技術協力や企業投資の拡大につながった。",
+      "year": 1979
+    },
+    {
+      "id": "l93",
+      "j": "j84",
+      "w": "w92",
+      "kind": "direct",
+      "theme": "経済・産業",
+      "explain": "イラン革命と中東情勢の変化が第二次石油危機の背景となり、日本のエネルギー政策に影響した。",
+      "year": 1979
+    },
+    {
+      "id": "l94",
+      "j": "j85",
+      "w": "w93",
+      "kind": "direct",
+      "theme": "経済・産業",
+      "explain": "協調的な為替調整で円高が進み、日本の輸出産業・金融政策や海外投資に大きく影響した。",
+      "year": 1985
+    },
+    {
+      "id": "l95",
+      "j": "j86",
+      "w": "w94",
+      "kind": "background",
+      "theme": "経済・産業",
+      "explain": "ベトナムの市場経済化やアジアの工業化が後年の日本企業進出に関わる。1986年の日本企業全体の動向をこれだけで説明しない。",
+      "year": 1986
+    },
+    {
+      "id": "l96",
+      "j": "j87",
+      "w": "w95",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "中国の政治的弾圧を受け国際社会の対中対応が変化し、日本も外交・経済協力をめぐり政策を検討した。",
+      "year": 1989
+    },
+    {
+      "id": "l97",
+      "j": "j88",
+      "w": "w96",
+      "kind": "chain",
+      "theme": "戦争・国際秩序",
+      "explain": "湾岸戦争での日本の資金拠出中心の対応が議論となり、国際平和協力の法整備につながった。",
+      "year": 1992
+    },
+    {
+      "id": "l98",
+      "j": "j88",
+      "w": "w97",
+      "kind": "background",
+      "theme": "戦争・国際秩序",
+      "explain": "冷戦終結後の紛争への対応と国際協力が、日本の国際貢献を考える背景となった。",
+      "year": 1992
+    },
+    {
+      "id": "l99",
+      "j": "j89",
+      "w": "w98",
+      "kind": "background",
+      "theme": "外交・交易",
+      "explain": "ソ連解体を受け、日本はロシア連邦との平和条約交渉を継続した。",
+      "year": 1993
+    },
+    {
+      "id": "l100",
+      "j": "j90",
+      "w": "w99",
+      "kind": "background",
+      "theme": "経済・産業",
+      "explain": "アジアの金融不安と日本国内の銀行・証券会社の問題が重なった。日本の金融危機をアジア通貨危機だけで説明しない。",
+      "year": 1997
+    },
+    {
+      "id": "l101",
+      "j": "j91",
+      "w": "w100",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "過去の歴史への認識と未来志向の協力を示す共同宣言を発表した。",
+      "year": 1998
+    },
+    {
+      "id": "l102",
+      "j": "j92",
+      "w": "w101",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "米国でのテロ後、日本は対テロ協力のため特別措置法を制定した。",
+      "year": 2001
+    },
+    {
+      "id": "l103",
+      "j": "j93",
+      "w": "w102",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "小泉首相が訪朝して金正日と会談し、正常化をめざす宣言に署名。拉致問題も主要な争点となった。",
+      "year": 2002
+    },
+    {
+      "id": "l104",
+      "j": "j94",
+      "w": "w103",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "米国主導のイラク戦争を受け、日本で復興支援の法的枠組みが整備された。",
+      "year": 2003
+    },
+    {
+      "id": "l105",
+      "j": "j95",
+      "w": "w104",
+      "kind": "direct",
+      "theme": "経済・産業",
+      "explain": "米国の金融危機が世界に波及し、日本では輸出産業などが大きな打撃を受けた。",
+      "year": 2008
+    },
+    {
+      "id": "l106",
+      "j": "j96",
+      "w": "w105",
+      "kind": "outbound",
+      "theme": "環境・災害",
+      "explain": "福島第一原発事故はドイツの政策判断にも影響した。日本から世界へ波及した逆方向の関係。",
+      "year": 2011
+    },
+    {
+      "id": "l107",
+      "j": "j97",
+      "w": "w106",
+      "kind": "direct",
+      "theme": "環境・災害",
+      "explain": "温室効果ガス排出削減の国際枠組みに日本も参加。採択は2015年、発効は2016年。",
+      "year": 2015
+    },
+    {
+      "id": "l108",
+      "j": "j98",
+      "w": "w107",
+      "kind": "direct",
+      "theme": "経済・産業",
+      "explain": "英国離脱の決定が同国に拠点を置く日本企業の投資・通商の見通しに影響した。正式離脱は2020年。",
+      "year": 2016
+    },
+    {
+      "id": "l109",
+      "j": "j99",
+      "w": "w108",
+      "kind": "direct",
+      "theme": "環境・災害",
+      "explain": "世界的流行により、日本でも緊急事態宣言・学校休業・移動制限などが起こった。地図はWHO本部を代表地点とし発生地を示すものではない。",
+      "year": 2020
+    },
+    {
+      "id": "l110",
+      "j": "j100",
+      "w": "w109",
+      "kind": "direct",
+      "theme": "社会・思想",
+      "explain": "世界的感染症の拡大で東京五輪が2020年から2021年へ延期された。",
+      "year": 2021
+    },
+    {
+      "id": "l111",
+      "j": "j101",
+      "w": "w110",
+      "kind": "direct",
+      "theme": "外交・交易",
+      "explain": "ミャンマーの政変と人権状況悪化により、日本の外交や開発協力のあり方が問われた。",
+      "year": 2021
+    },
+    {
+      "id": "l112",
+      "j": "j102",
+      "w": "w111",
+      "kind": "direct",
+      "theme": "戦争・国際秩序",
+      "explain": "侵攻を受け日本は制裁措置やウクライナ支援を行い、安全保障政策にも影響した。",
+      "year": 2022
+    },
+    {
+      "id": "l113",
+      "j": "j103",
+      "w": "w111",
+      "kind": "chain",
+      "theme": "経済・産業",
+      "explain": "侵攻に伴う供給懸念や市場混乱が日本のエネルギー価格にも波及した。",
+      "year": 2022
+    },
+    {
+      "id": "l114",
+      "j": "j104",
+      "w": "w111",
+      "kind": "background",
+      "theme": "戦争・国際秩序",
+      "explain": "侵攻が続く中、広島サミットでは国際秩序やウクライナ支援が主要課題となった。",
+      "year": 2023
+    }
+  ],
+  "extra": [
+    {
+      "id": "x1",
+      "year": 1756,
+      "title": "七年戦争が始まる",
+      "place": "london",
+      "region": "west",
+      "kind": "補足の世界史",
+      "description": "英仏などが世界的規模で戦い、北米・インドを含む覇権関係が変化した。"
+    },
+    {
+      "id": "x2",
+      "year": 1787,
+      "title": "アメリカ合衆国憲法制定",
+      "place": "philadelphia",
+      "region": "america",
+      "kind": "補足の世界史",
+      "description": "連邦国家の政治制度を整える憲法が制定された。"
+    },
+    {
+      "id": "x3",
+      "year": 1798,
+      "title": "ナポレオンのエジプト遠征",
+      "place": "cairo",
+      "region": "westasia",
+      "kind": "補足の世界史",
+      "description": "欧州列強の戦争とエジプトへの軍事進出が結びついた。"
+    },
+    {
+      "id": "x4",
+      "year": 1804,
+      "title": "ナポレオンが皇帝に即位",
+      "place": "paris",
+      "region": "west",
+      "kind": "補足の世界史",
+      "description": "フランス革命後の政治体制が帝政へ移行した。"
+    },
+    {
+      "id": "x5",
+      "year": 1815,
+      "title": "ウィーン会議とウィーン体制",
+      "place": "vienna",
+      "region": "west",
+      "kind": "補足の世界史",
+      "description": "ナポレオン戦争後の欧州国際秩序を再編した。"
+    },
+    {
+      "id": "x6",
+      "year": 1830,
+      "title": "フランス七月革命",
+      "place": "paris",
+      "region": "west",
+      "kind": "補足の世界史",
+      "description": "立憲主義と政治参加の拡大を求める動きが高まった。"
+    },
+    {
+      "id": "x7",
+      "year": 1830,
+      "title": "オランダがジャワで強制栽培制度を開始",
+      "place": "jakarta",
+      "region": "seasia",
+      "kind": "補足の世界史",
+      "description": "植民地インドネシアで輸出作物の栽培を強制した。"
+    },
+    {
+      "id": "x8",
+      "year": 1846,
+      "title": "米墨戦争",
+      "place": "mexico",
+      "region": "america",
+      "kind": "補足の世界史",
+      "description": "米国の領土拡張をめぐる戦争が起こった。"
+    },
+    {
+      "id": "x9",
+      "year": 1848,
+      "title": "フランス二月革命",
+      "place": "paris",
+      "region": "west",
+      "kind": "補足の世界史",
+      "description": "第二共和政が成立し、欧州各地に革命運動が広がった。"
+    },
+    {
+      "id": "x10",
+      "year": 1848,
+      "title": "マルクスとエンゲルスの『共産党宣言』",
+      "place": "london",
+      "region": "west",
+      "kind": "補足の世界史",
+      "description": "資本主義社会と階級関係を批判する思想が示された。"
+    },
+    {
+      "id": "x11",
+      "year": 1851,
+      "title": "太平天国の乱",
+      "place": "nanjing",
+      "region": "china",
+      "kind": "補足の世界史",
+      "description": "清の政治・社会矛盾を背景に大規模な反乱が起こった。"
+    },
+    {
+      "id": "x12",
+      "year": 1857,
+      "title": "インド大反乱",
+      "place": "delhi",
+      "region": "seasia",
+      "kind": "補足の世界史",
+      "description": "英東インド会社支配に対する反乱が起こり、のち英国による直接統治へ移った。"
+    },
+    {
+      "id": "x13",
+      "year": 1861,
+      "title": "リンカンの大統領就任と南北戦争",
+      "place": "washington",
+      "region": "america",
+      "kind": "補足の世界史",
+      "description": "奴隷制と国家の統一をめぐる米国内戦が始まった。"
+    },
+    {
+      "id": "x14",
+      "year": 1863,
+      "title": "米国の奴隷解放宣言",
+      "place": "washington",
+      "region": "america",
+      "kind": "補足の世界史",
+      "description": "南北戦争中に反乱地域の奴隷の解放を宣言した。"
+    },
+    {
+      "id": "x15",
+      "year": 1871,
+      "title": "ドイツ帝国成立",
+      "place": "berlin",
+      "region": "west",
+      "kind": "補足の世界史",
+      "description": "プロイセン中心のドイツ統一が実現した。"
+    },
+    {
+      "id": "x16",
+      "year": 1878,
+      "title": "ベルリン会議とバルカン問題",
+      "place": "berlin",
+      "region": "west",
+      "kind": "補足の世界史",
+      "description": "東方問題とバルカンの領土秩序が協議された。1884年のアフリカ分割会議と区別。"
+    },
+    {
+      "id": "x17",
+      "year": 1885,
+      "title": "インド国民会議結成",
+      "place": "bombay",
+      "region": "seasia",
+      "kind": "補足の世界史",
+      "description": "英領インドでの政治的要求を組織化する運動の出発点となった。"
+    },
+    {
+      "id": "x18",
+      "year": 1886,
+      "title": "ビルマが英領インドに編入される",
+      "place": "yangon",
+      "region": "seasia",
+      "kind": "補足の世界史",
+      "description": "英国によるビルマの植民地化が進んだ。"
+    },
+    {
+      "id": "x19",
+      "year": 1898,
+      "title": "米西戦争とフィリピンの帰属変化",
+      "place": "manila",
+      "region": "seasia",
+      "kind": "補足の世界史",
+      "description": "米西戦争の結果、フィリピンにおける米国支配が拡大した。"
+    },
+    {
+      "id": "x20",
+      "year": 1905,
+      "title": "イラン立憲革命の始まり",
+      "place": "tehran",
+      "region": "westasia",
+      "kind": "補足の世界史",
+      "description": "立憲制・議会を求める運動が高まった。"
+    },
+    {
+      "id": "x21",
+      "year": 1908,
+      "title": "青年トルコ人革命",
+      "place": "istanbul",
+      "region": "westasia",
+      "kind": "補足の世界史",
+      "description": "オスマン帝国で憲法復活を求める運動が成功した。"
+    },
+    {
+      "id": "x22",
+      "year": 1911,
+      "title": "辛亥革命",
+      "place": "wuhan",
+      "region": "china",
+      "kind": "補足の世界史",
+      "description": "清朝が崩壊へ向かい、翌1912年に中華民国が成立した。"
+    },
+    {
+      "id": "x23",
+      "year": 1912,
+      "title": "バルカン戦争",
+      "place": "sarajevo",
+      "region": "west",
+      "kind": "補足の世界史",
+      "description": "バルカン諸国とオスマン帝国の戦争が欧州の緊張を高めた。"
+    },
+    {
+      "id": "x24",
+      "year": 1917,
+      "title": "バルフォア宣言",
+      "place": "london",
+      "region": "west",
+      "kind": "補足の世界史",
+      "description": "英国政府がパレスチナにおけるユダヤ人の民族的郷土の確立を支持した。"
+    },
+    {
+      "id": "x25",
+      "year": 1922,
+      "title": "ソビエト社会主義共和国連邦成立",
+      "place": "moscow",
+      "region": "east",
+      "kind": "補足の世界史",
+      "description": "革命後の国家体制がソ連として整えられた。"
+    },
+    {
+      "id": "x26",
+      "year": 1925,
+      "title": "ロカルノ条約",
+      "place": "locarno",
+      "region": "west",
+      "kind": "補足の世界史",
+      "description": "欧州諸国が西部国境の現状維持などを定めた。"
+    },
+    {
+      "id": "x27",
+      "year": 1933,
+      "title": "米国のニューディール政策",
+      "place": "washington",
+      "region": "america",
+      "kind": "補足の世界史",
+      "description": "世界恐慌に対処するため政府の経済介入を強化した。"
+    },
+    {
+      "id": "x28",
+      "year": 1947,
+      "title": "インドとパキスタンが分離独立",
+      "place": "delhi",
+      "region": "seasia",
+      "kind": "補足の世界史",
+      "description": "英領インドは分離独立し、宗教対立などによる大規模な移動・暴力が生じた。"
+    },
+    {
+      "id": "x29",
+      "year": 1948,
+      "title": "イスラエル建国と第一次中東戦争",
+      "place": "jerusalem",
+      "region": "westasia",
+      "kind": "補足の世界史",
+      "description": "委任統治終了後、国家成立と周辺国との戦争が続いた。"
+    },
+    {
+      "id": "x30",
+      "year": 1949,
+      "title": "中華人民共和国の成立",
+      "place": "beijing",
+      "region": "china",
+      "kind": "補足の世界史",
+      "description": "国共内戦を経て中国大陸に中華人民共和国が成立した。"
+    },
+    {
+      "id": "x31",
+      "year": 1954,
+      "title": "東南アジア条約機構（SEATO）成立",
+      "place": "manila",
+      "region": "seasia",
+      "kind": "補足の世界史",
+      "description": "冷戦下で東南アジアを対象とする集団安全保障の枠組みが設けられた。"
+    },
+    {
+      "id": "x32",
+      "year": 1957,
+      "title": "ソ連の人工衛星スプートニク打上げ",
+      "place": "moscow",
+      "region": "east",
+      "kind": "補足の世界史",
+      "description": "宇宙技術開発をめぐる米ソ競争が本格化した。"
+    },
+    {
+      "id": "x33",
+      "year": 1961,
+      "title": "ベルリンの壁建設",
+      "place": "berlin",
+      "region": "west",
+      "kind": "補足の世界史",
+      "description": "東西ドイツの分断が象徴的な壁として可視化された。"
+    },
+    {
+      "id": "x34",
+      "year": 1962,
+      "title": "キューバ危機",
+      "place": "havana",
+      "region": "america",
+      "kind": "補足の世界史",
+      "description": "米ソ間の核戦争の危機が高まった。"
+    },
+    {
+      "id": "x35",
+      "year": 1975,
+      "title": "ベトナム戦争終結",
+      "place": "saigon",
+      "region": "seasia",
+      "kind": "補足の世界史",
+      "description": "サイゴン陥落によりベトナム戦争が終結へ向かい、翌年ベトナム社会主義共和国成立。"
+    },
+    {
+      "id": "x36",
+      "year": 1979,
+      "title": "ソ連のアフガニスタン侵攻",
+      "place": "kabul",
+      "region": "westasia",
+      "kind": "補足の世界史",
+      "description": "ソ連軍の侵攻により長期の戦争が始まった。"
+    },
+    {
+      "id": "x37",
+      "year": 1986,
+      "title": "チェルノブイリ原発事故",
+      "place": "chernobyl",
+      "region": "east",
+      "kind": "補足の世界史",
+      "description": "原発事故の被害と原子力利用の安全性が国際問題となった。"
+    },
+    {
+      "id": "x38",
+      "year": 1987,
+      "title": "中距離核戦力（INF）全廃条約",
+      "place": "washington",
+      "region": "america",
+      "kind": "補足の世界史",
+      "description": "米ソが中距離ミサイル廃棄に合意した。"
+    },
+    {
+      "id": "x39",
+      "year": 1990,
+      "title": "ドイツの再統一",
+      "place": "berlin",
+      "region": "west",
+      "kind": "補足の世界史",
+      "description": "東西ドイツが統一し、欧州政治秩序が大きく変わった。"
+    },
+    {
+      "id": "x40",
+      "year": 1993,
+      "title": "欧州連合（EU）発足",
+      "place": "brussels",
+      "region": "west",
+      "kind": "補足の世界史",
+      "description": "マーストリヒト条約に基づきEUが発足した。"
+    },
+    {
+      "id": "x41",
+      "year": 1994,
+      "title": "南アフリカで全人種参加選挙",
+      "place": "pretoria",
+      "region": "westasia",
+      "kind": "補足の世界史",
+      "description": "アパルトヘイトを終える体制転換が進み、マンデラが大統領になった。"
+    },
+    {
+      "id": "x42",
+      "year": 2002,
+      "title": "ユーロ紙幣・硬貨の流通開始",
+      "place": "brussels",
+      "region": "west",
+      "kind": "補足の世界史",
+      "description": "欧州単一通貨の現金流通が始まった。"
+    },
+    {
+      "id": "x43",
+      "year": 2011,
+      "title": "アラブの春",
+      "place": "tunis",
+      "region": "westasia",
+      "kind": "補足の世界史",
+      "description": "北アフリカ・西アジア各地で民主化・政権交代を求める運動が広がった。"
+    },
+    {
+      "id": "x44",
+      "year": 2014,
+      "title": "ロシアによるクリミア併合",
+      "place": "crimea",
+      "region": "east",
+      "kind": "補足の世界史",
+      "description": "ウクライナ領クリミアの併合をめぐり国際的な対立が深まった。"
+    },
+    {
+      "id": "x45",
+      "year": 2020,
+      "title": "英国のEU正式離脱",
+      "place": "london",
+      "region": "west",
+      "kind": "補足の世界史",
+      "description": "2016年の国民投票を受け2020年に英国がEUから離脱した。"
+    }
+  ],
+  "supplemental": [
+    {
+      "id": "se1",
+      "year": 1700,
+      "date": "18世紀頃",
+      "title": "問屋制家内工業の発達",
+      "kind": "社会経済史",
+      "summary": "問屋が原料や資金を提供し、農村家内工業の生産物を買い集める仕組みが広がった。",
+      "change": "家内制手工業・問屋制家内工業・工場制手工業を比較。",
+      "exam": "問屋制家内工業・家内工業・農村工業。",
+      "level": 3,
+      "theme": "産業・技術",
+      "place": "tokyo"
+    },
+    {
+      "id": "se2",
+      "year": 1716,
+      "date": "1716年以降",
+      "title": "享保の改革",
+      "kind": "社会経済史",
+      "summary": "徳川吉宗が年貢増徴・倹約・新田開発などを通じ幕府財政の再建を図った。",
+      "change": "米価や財政問題に対する政策を理解する。",
+      "exam": "徳川吉宗・上米の制・新田開発・足高の制。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se3",
+      "year": 1722,
+      "date": "1722年",
+      "title": "上米の制",
+      "kind": "社会経済史",
+      "summary": "諸大名が石高1万石につき100石を幕府に献納し、参勤交代の在府期間を緩和された。",
+      "change": "幕府財政の不足を大名にも負担させる政策。",
+      "exam": "上米の制1722年・徳川吉宗。",
+      "level": 3,
+      "theme": "土地・租税",
+      "place": "tokyo"
+    },
+    {
+      "id": "se4",
+      "year": 1730,
+      "date": "1730年",
+      "title": "堂島米市場の公認",
+      "kind": "社会経済史",
+      "summary": "大坂の堂島米市場が公認され、帳合米取引なども行われた。",
+      "change": "米価形成と信用取引・先物取引の歴史を押さえる。",
+      "exam": "堂島米市場1730年・帳合米取引。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se5",
+      "year": 1736,
+      "date": "1736年",
+      "title": "元文の改鋳",
+      "kind": "社会経済史",
+      "summary": "徳川吉宗期に金銀貨の品位を調整する貨幣改鋳が行われた。",
+      "change": "元禄改鋳との違いを確認する。",
+      "exam": "元文改鋳1736年・吉宗。",
+      "level": 2,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se6",
+      "year": 1750,
+      "date": "18世紀後半",
+      "title": "農村工業とマニュファクチュア",
+      "kind": "社会経済史",
+      "summary": "各地の織物・製糸・酒造などで生産の集約化が進んだ。",
+      "change": "工場制手工業（マニュファクチュア）の発展は近代工場制への接続点。",
+      "exam": "工場制手工業・桐生織・西陣織。",
+      "level": 2,
+      "theme": "産業・技術",
+      "place": "tokyo"
+    },
+    {
+      "id": "se7",
+      "year": 1767,
+      "date": "1767年以降",
+      "title": "田沼意次と商業重視の政策",
+      "kind": "社会経済史",
+      "summary": "株仲間の奨励や運上・冥加の徴収、鉱山開発など商業収入を重視した。",
+      "change": "農業年貢だけでなく市場・商人への課税を進める。",
+      "exam": "田沼意次・株仲間・運上・冥加・蝦夷地開発。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se8",
+      "year": 1787,
+      "date": "1787年以降",
+      "title": "寛政の改革",
+      "kind": "社会経済史",
+      "summary": "松平定信が倹約・帰農・備荒貯蓄などを進め、農村と幕府財政の立て直しを図った。",
+      "change": "商業重視政策との対比で農村再建・備荒策を捉える。",
+      "exam": "松平定信・囲米・旧里帰農令・棄捐令。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se9",
+      "year": 1789,
+      "date": "1789年",
+      "title": "棄捐令",
+      "kind": "社会経済史",
+      "summary": "旗本・御家人の札差に対する債務の一部を棄却し、武士の経済的困難を救済した。",
+      "change": "武士の米収入と借金・札差金融の関係を理解。",
+      "exam": "棄捐令1789年・松平定信・札差。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se10",
+      "year": 1820,
+      "date": "19世紀前半",
+      "title": "農村の豪農・地主と商品生産",
+      "kind": "社会経済史",
+      "summary": "農村では有力百姓が土地や金融を通じて成長し、農村市場や手工業を支えた。",
+      "change": "百姓層の分化と土地集積が村の社会構造を変えた。",
+      "exam": "豪農・地主・小作・寄生地主制への接続。",
+      "level": 3,
+      "theme": "産業・技術",
+      "place": "tokyo"
+    },
+    {
+      "id": "se11",
+      "year": 1833,
+      "date": "1833〜1839年頃",
+      "title": "天保の飢饉",
+      "kind": "社会経済史",
+      "summary": "冷害などで食料供給が悪化し、各地で飢饉・打ちこわしが起こった。",
+      "change": "農業生産・市場・地域間流通と社会不安の関係。",
+      "exam": "天保の飢饉・大塩平八郎の乱1837年。",
+      "level": 3,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se12",
+      "year": 1841,
+      "date": "1841年",
+      "title": "株仲間解散令",
+      "kind": "社会経済史",
+      "summary": "水野忠邦が物価引き下げを狙って株仲間の解散を命じた。",
+      "change": "統制撤廃が必ず価格低下を生むとは限らない。",
+      "exam": "天保の改革・水野忠邦・株仲間解散令。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se13",
+      "year": 1859,
+      "date": "1859年",
+      "title": "開港と貿易開始",
+      "kind": "社会経済史",
+      "summary": "横浜・長崎・箱館が開港し、生糸・茶などの輸出が増えた。",
+      "change": "輸出拡大と国内需給変化が物価上昇・社会不安へつながった。",
+      "exam": "1858年通商条約→1859年開港・生糸輸出。",
+      "level": 3,
+      "theme": "商業・流通",
+      "place": "tokyo"
+    },
+    {
+      "id": "se14",
+      "year": 1860,
+      "date": "1860年",
+      "title": "万延の改鋳と金貨流出対策",
+      "kind": "社会経済史",
+      "summary": "金銀交換比率の違いから金貨が海外へ流出したため、幕府は金貨の金含有量を引き下げた。",
+      "change": "国際通貨交換と金銀比価の差が国内物価を左右した。",
+      "exam": "万延の改鋳・1860年・金貨流出。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se15",
+      "year": 1868,
+      "date": "1868年",
+      "title": "明治維新と近代経済制度の整備",
+      "kind": "社会経済史",
+      "summary": "新政府は藩を超える行政・貨幣・税・交通の制度を整え、中央集権化を進めた。",
+      "change": "政治統合が全国市場と近代財政の基盤になる。",
+      "exam": "廃藩置県1871年・地租改正1873年。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se16",
+      "year": 1869,
+      "date": "1869年",
+      "title": "版籍奉還",
+      "kind": "社会経済史",
+      "summary": "諸藩主が土地・人民の名目上の支配権を朝廷へ返し、知藩事に任命された。",
+      "change": "旧藩の財政・支配の再編に向けた第一段階。",
+      "exam": "版籍奉還1869→廃藩置県1871。",
+      "level": 3,
+      "theme": "土地・租税",
+      "place": "tokyo"
+    },
+    {
+      "id": "se17",
+      "year": 1871,
+      "date": "1871年",
+      "title": "新貨条例と円の採用",
+      "kind": "社会経済史",
+      "summary": "円・銭・厘を用いる近代貨幣制度が制定された。",
+      "change": "江戸の三貨制度から統一的な貨幣単位へ移行。",
+      "exam": "新貨条例・1871年・円。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se18",
+      "year": 1871,
+      "date": "1871年",
+      "title": "廃藩置県と財政の中央集権化",
+      "kind": "社会経済史",
+      "summary": "藩を廃して府県に再編し、全国的な行政・財政の一元化を進めた。",
+      "change": "藩ごとの徴税・財政から近代国家財政へと転換。",
+      "exam": "廃藩置県1871年。",
+      "level": 3,
+      "theme": "土地・租税",
+      "place": "tokyo"
+    },
+    {
+      "id": "se19",
+      "year": 1872,
+      "date": "1872年",
+      "title": "富岡製糸場の操業開始",
+      "kind": "社会経済史",
+      "summary": "政府が官営模範製糸場を設け、フランス式の製糸技術を導入した。",
+      "change": "生糸輸出と外貨獲得、技術者の育成が目的。",
+      "exam": "富岡製糸場1872年・官営模範工場・生糸。",
+      "level": 3,
+      "theme": "産業・技術",
+      "place": "tokyo"
+    },
+    {
+      "id": "se20",
+      "year": 1872,
+      "date": "1872年",
+      "title": "新橋・横浜間の鉄道開業",
+      "kind": "社会経済史",
+      "summary": "日本で本格的な鉄道が開通し、人・物資の輸送が大きく変化し始めた。",
+      "change": "交通費・時間の削減が市場統合と都市化を促した。",
+      "exam": "鉄道開業1872年・新橋・横浜。",
+      "level": 3,
+      "theme": "商業・流通",
+      "place": "tokyo"
+    },
+    {
+      "id": "se21",
+      "year": 1872,
+      "date": "1872年",
+      "title": "国立銀行条例",
+      "kind": "社会経済史",
+      "summary": "米国の制度を参考に民間の国立銀行の設立を認めた。",
+      "change": "近代銀行制度が整い、後の日本銀行設立に至る。",
+      "exam": "「国立銀行」は国営銀行ではない・渋沢栄一・第一国立銀行。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se22",
+      "year": 1872,
+      "date": "1872年",
+      "title": "田畑永代売買の解禁",
+      "kind": "社会経済史",
+      "summary": "近世以来の土地売買規制を解除し、土地の売買を可能にした。",
+      "change": "地租改正に先立つ私的土地所有権の整備。",
+      "exam": "1643年永代売買禁止→1872年解禁。",
+      "level": 2,
+      "theme": "土地・租税",
+      "place": "tokyo"
+    },
+    {
+      "id": "se23",
+      "year": 1873,
+      "date": "1873年",
+      "title": "地租改正条例",
+      "kind": "社会経済史",
+      "summary": "土地所有者を納税者とし、地券で把握した地価を標準に年3％の金納地租を定めた。",
+      "change": "米納年貢から定額の金納地租へ、国家の税収安定化。",
+      "exam": "地租改正1873年・地券・地価3％→1877年2.5％。",
+      "level": 3,
+      "theme": "土地・租税",
+      "place": "tokyo"
+    },
+    {
+      "id": "se24",
+      "year": 1873,
+      "date": "1873年",
+      "title": "徴兵令と社会の変化",
+      "kind": "社会経済史",
+      "summary": "国民を基礎とする軍事動員制度が設けられ、農民・家族の生活にも影響した。",
+      "change": "身分制軍事から国民国家の負担へ移る一方、免役規定も存在した。",
+      "exam": "徴兵令1873年・血税一揆。",
+      "level": 3,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se25",
+      "year": 1874,
+      "date": "1874年",
+      "title": "殖産興業の本格化",
+      "kind": "社会経済史",
+      "summary": "官営工場・鉱山・通信・鉄道など、政府が産業基盤の整備を進めた。",
+      "change": "西洋技術の導入と民間への払い下げが産業発展を促す。",
+      "exam": "殖産興業・お雇い外国人・官営模範工場。",
+      "level": 2,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se26",
+      "year": 1876,
+      "date": "1876年",
+      "title": "秩禄処分と金禄公債",
+      "kind": "社会経済史",
+      "summary": "政府は家禄・賞典禄の支給を整理し、公債で旧士族への給付を清算した。",
+      "change": "士族の経済基盤喪失と政府財政負担の軽減。",
+      "exam": "金禄公債証書発行条例1876年・秩禄処分。",
+      "level": 3,
+      "theme": "土地・租税",
+      "place": "tokyo"
+    },
+    {
+      "id": "se27",
+      "year": 1877,
+      "date": "1877年",
+      "title": "地租税率の引下げ",
+      "kind": "社会経済史",
+      "summary": "農民の負担に対する反発などを背景に地租を地価の3％から2.5％に引き下げた。",
+      "change": "地租改正後も農民の生活をめぐる問題が続いた。",
+      "exam": "地租改正1873年・2.5％へ引下げ1877年。",
+      "level": 3,
+      "theme": "土地・租税",
+      "place": "tokyo"
+    },
+    {
+      "id": "se28",
+      "year": 1880,
+      "date": "1880年代",
+      "title": "官営事業の払い下げと財閥の形成",
+      "kind": "社会経済史",
+      "summary": "政府の官営工場・鉱山などが民間へ払い下げられ、三井・三菱などの事業が拡大した。",
+      "change": "官から民への資本移転と政商・財閥の成長。",
+      "exam": "官営工場払下概則1880年・三井・三菱。",
+      "level": 3,
+      "theme": "産業・技術",
+      "place": "tokyo"
+    },
+    {
+      "id": "se29",
+      "year": 1881,
+      "date": "1881年以降",
+      "title": "松方財政（デフレ政策）",
+      "kind": "社会経済史",
+      "summary": "松方正義が紙幣整理・緊縮財政を進め、インフレ抑制と財政再建を図った。",
+      "change": "米価・地価下落が農民負担を重くし、土地の集中・寄生地主制の拡大につながった。",
+      "exam": "松方正義・松方デフレ・農民の没落・寄生地主制。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se30",
+      "year": 1882,
+      "date": "1882年",
+      "title": "日本銀行の設立",
+      "kind": "社会経済史",
+      "summary": "中央銀行として日本銀行が設立され、通貨制度・金融秩序の整備を担った。",
+      "change": "近代国家の銀行制度と紙幣発行の集中化。",
+      "exam": "日本銀行1882年、1885年に日本銀行券発行開始。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se31",
+      "year": 1884,
+      "date": "1884年",
+      "title": "秩父事件と農村困窮",
+      "kind": "社会経済史",
+      "summary": "埼玉の養蚕・生糸関係地域で、負債に苦しむ農民らが困民党を組織して蜂起した。",
+      "change": "デフレと輸出商品価格の変動が農民生活・民権運動に影響。",
+      "exam": "秩父事件1884年・困民党・松方デフレ。",
+      "level": 3,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se32",
+      "year": 1885,
+      "date": "1885年",
+      "title": "日本銀行券の発行開始",
+      "kind": "社会経済史",
+      "summary": "日本銀行が兌換銀行券を発行し、通貨制度の整備が進んだ。",
+      "change": "国立銀行紙幣の制度から中央銀行を軸とした仕組みへ。",
+      "exam": "日本銀行券1885年・銀兌換。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se33",
+      "year": 1886,
+      "date": "1880年代後半",
+      "title": "綿紡績業の発展",
+      "kind": "社会経済史",
+      "summary": "大阪紡績会社などを中心に機械制大工業が発展し、綿糸生産が拡大した。",
+      "change": "工場労働・綿糸輸入代替と女性労働の拡大。",
+      "exam": "大阪紡績会社1882年設立・1883年操業、渋沢栄一。",
+      "level": 3,
+      "theme": "産業・技術",
+      "place": "tokyo"
+    },
+    {
+      "id": "se34",
+      "year": 1889,
+      "date": "1889年",
+      "title": "東海道線の全通",
+      "kind": "社会経済史",
+      "summary": "新橋・神戸間が鉄道でつながり、国内輸送網の整備が進んだ。",
+      "change": "産地・消費地を結ぶ全国市場と都市化が進展。",
+      "exam": "1889年東海道線全通。",
+      "level": 2,
+      "theme": "商業・流通",
+      "place": "tokyo"
+    },
+    {
+      "id": "se35",
+      "year": 1890,
+      "date": "1890年代",
+      "title": "女工・工場労働者の増加",
+      "kind": "社会経済史",
+      "summary": "製糸・紡績業の拡大で、若年女性を含む労働者が工場で長時間働いた。",
+      "change": "近代産業化の成長と労働環境・労働問題の発生。",
+      "exam": "『女工哀史』（刊行は1925年）・『あゝ野麦峠』（刊行は1968年）。",
+      "level": 3,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se36",
+      "year": 1891,
+      "date": "1891年",
+      "title": "足尾銅山鉱毒問題の顕在化",
+      "kind": "社会経済史",
+      "summary": "鉱山の生産拡大にともない、渡良瀬川流域などで鉱毒被害への住民の抗議が強まった。",
+      "change": "産業発展の利益と環境・地域社会への負担を考える。",
+      "exam": "足尾銅山鉱毒事件・田中正造・谷中村。",
+      "level": 3,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se37",
+      "year": 1894,
+      "date": "1894〜1895年",
+      "title": "日清戦争の賠償金と産業資本",
+      "kind": "社会経済史",
+      "summary": "下関条約に基づく清からの賠償金が軍備拡張や工業化・金本位制の準備などに充てられた。",
+      "change": "戦争・国家財政と重工業発展の連関。",
+      "exam": "下関条約1895年・賠償金・八幡製鉄所。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se38",
+      "year": 1896,
+      "date": "1896年",
+      "title": "日本郵船・紡績など大企業の発展",
+      "kind": "社会経済史",
+      "summary": "海運・紡績・貿易などで大企業の経営基盤が整い、海外市場との接続が進んだ。",
+      "change": "産業発展を支える商社・銀行・海運の役割。",
+      "exam": "日本郵船1885年設立・三菱・財閥。",
+      "level": 2,
+      "theme": "産業・技術",
+      "place": "tokyo"
+    },
+    {
+      "id": "se39",
+      "year": 1897,
+      "date": "1897年",
+      "title": "金本位制の採用",
+      "kind": "社会経済史",
+      "summary": "貨幣法により金本位制が採用され、国際決済・貿易の通貨基盤が整えられた。",
+      "change": "日清戦争賠償金と金準備の確保が背景。",
+      "exam": "金本位制1897年・貨幣法・金兌換。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se40",
+      "year": 1897,
+      "date": "1897年",
+      "title": "労働組合期成会の結成",
+      "kind": "社会経済史",
+      "summary": "高野房太郎・片山潜らが労働組合運動の育成を目指して活動した。",
+      "change": "工場労働者の増加と労働運動の形成。",
+      "exam": "労働組合期成会・高野房太郎・片山潜。",
+      "level": 3,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se41",
+      "year": 1901,
+      "date": "1901年",
+      "title": "官営八幡製鉄所の操業開始",
+      "kind": "社会経済史",
+      "summary": "官営八幡製鉄所が操業を始め、鉄鋼生産の基盤となった。",
+      "change": "日清戦争後の重工業化と軍需・鉄道需要の拡大。",
+      "exam": "八幡製鉄所1901年・北九州・官営。",
+      "level": 3,
+      "theme": "産業・技術",
+      "place": "tokyo"
+    },
+    {
+      "id": "se42",
+      "year": 1904,
+      "date": "1904〜1905年",
+      "title": "日露戦争と国債・増税",
+      "kind": "社会経済史",
+      "summary": "戦争遂行のため増税・公債発行・外国資本への依存が進んだ。",
+      "change": "戦争の軍事費が国民生活と国家財政に影響した。",
+      "exam": "日露戦争・戦費・外債・増税。",
+      "level": 2,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se43",
+      "year": 1906,
+      "date": "1906年",
+      "title": "鉄道国有法",
+      "kind": "社会経済史",
+      "summary": "主要な民営鉄道の国有化を決め、幹線輸送の統合を進めた。",
+      "change": "輸送・軍事・産業政策の連携が進む。",
+      "exam": "鉄道国有法1906年。",
+      "level": 3,
+      "theme": "産業・技術",
+      "place": "tokyo"
+    },
+    {
+      "id": "se44",
+      "year": 1907,
+      "date": "1907年",
+      "title": "日露戦争後の恐慌",
+      "kind": "社会経済史",
+      "summary": "戦後の景気後退で金融・企業経営の不安が広がった。",
+      "change": "戦争による需要増の後の反動と経済成長の変動を理解する。",
+      "exam": "1907年恐慌・日露戦争後。",
+      "level": 2,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se45",
+      "year": 1910,
+      "date": "1910年代",
+      "title": "軽工業中心から重化学工業化へ",
+      "kind": "社会経済史",
+      "summary": "繊維工業に加えて鉄鋼・造船・化学工業などの比重が徐々に高まった。",
+      "change": "第一次世界大戦を境に重化学工業化がさらに進む。",
+      "exam": "軽工業（製糸・紡績）と重工業（製鉄・造船）の比較。",
+      "level": 3,
+      "theme": "産業・技術",
+      "place": "tokyo"
+    },
+    {
+      "id": "se46",
+      "year": 1911,
+      "date": "1911年（施行1916年）",
+      "title": "工場法の制定",
+      "kind": "社会経済史",
+      "summary": "女性・年少者の労働条件を保護する工場法が制定された。",
+      "change": "工業化の進展による労働問題に対する初期の法的対応。",
+      "exam": "工場法1911年制定→1916年施行。",
+      "level": 3,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se47",
+      "year": 1914,
+      "date": "1914年",
+      "title": "第一次世界大戦と大戦景気",
+      "kind": "社会経済史",
+      "summary": "欧州市場の供給減少・アジア市場での需要増を背景に日本の輸出・工業生産が拡大した。",
+      "change": "貿易拡大と物価高・都市生活の変化が同時に進む。",
+      "exam": "大戦景気・輸出増・船成金。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se48",
+      "year": 1916,
+      "date": "1916年",
+      "title": "工場法の施行",
+      "kind": "社会経済史",
+      "summary": "1911年制定の工場法が施行され、一定の女性・年少労働者への保護規定が適用された。",
+      "change": "法制定と社会への適用の時間差を理解。",
+      "exam": "1911年制定→1916年施行。",
+      "level": 2,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se49",
+      "year": 1917,
+      "date": "1917年",
+      "title": "造船・化学・機械工業の成長",
+      "kind": "社会経済史",
+      "summary": "大戦景気を受けて重化学工業や海運業で生産・投資が拡大した。",
+      "change": "製糸・紡績中心から重化学工業の比重増へ。",
+      "exam": "船成金・大戦景気・重化学工業。",
+      "level": 3,
+      "theme": "産業・技術",
+      "place": "tokyo"
+    },
+    {
+      "id": "se50",
+      "year": 1918,
+      "date": "1918年",
+      "title": "米騒動",
+      "kind": "社会経済史",
+      "summary": "米価高騰への抗議が富山の漁村などから全国へ広がり、寺内正毅内閣退陣の一因となった。",
+      "change": "経済成長の果実と物価上昇の負担が一致しない社会問題。",
+      "exam": "米騒動1918年・シベリア出兵・原敬内閣成立。",
+      "level": 3,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se51",
+      "year": 1920,
+      "date": "1920年",
+      "title": "戦後恐慌",
+      "kind": "社会経済史",
+      "summary": "大戦景気後の輸出低迷や投機の反動で株価・商品相場が下落し、企業破綻が相次いだ。",
+      "change": "大戦景気→戦後恐慌→震災恐慌→金融恐慌→昭和恐慌の順序。",
+      "exam": "戦後恐慌1920年。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se52",
+      "year": 1922,
+      "date": "1922年",
+      "title": "健康保険法の制定",
+      "kind": "社会経済史",
+      "summary": "労働者を対象とする公的医療保険制度の法的基礎が整えられた。",
+      "change": "産業化・都市化に伴う社会保険の導入。",
+      "exam": "健康保険法1922年制定→1927年施行。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se53",
+      "year": 1923,
+      "date": "1923年",
+      "title": "関東大震災と震災恐慌",
+      "kind": "社会経済史",
+      "summary": "震災によって企業活動・金融機関が被害を受け、震災手形の問題が後の金融不安につながった。",
+      "change": "災害による金融危機が政策対応と結びつく。",
+      "exam": "関東大震災1923年・震災手形。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se54",
+      "year": 1925,
+      "date": "1925年",
+      "title": "普通選挙法と都市大衆社会",
+      "kind": "社会経済史",
+      "summary": "満25歳以上の男性に衆院選挙権が広がり、都市の労働者や新中間層を含む大衆政治が進展した。",
+      "change": "社会階層の変化と政治参加の拡大・限界。",
+      "exam": "普通選挙法1925年・女性は選挙権なし。",
+      "level": 3,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se55",
+      "year": 1926,
+      "date": "1926年",
+      "title": "小作争議・労働争議の増加",
+      "kind": "社会経済史",
+      "summary": "地主と小作人、企業と労働者の間で賃料・賃金・雇用などをめぐる交渉が活発となった。",
+      "change": "地主制・資本主義の発展が権利や分配の問題を生む。",
+      "exam": "小作争議・労働争議・日本農民組合1922年。",
+      "level": 2,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se56",
+      "year": 1927,
+      "date": "1927年",
+      "title": "昭和金融恐慌",
+      "kind": "社会経済史",
+      "summary": "不良債権や震災手形の処理などを背景に銀行の取り付け・休業が相次いだ。",
+      "change": "金融機関への信用不安が実体経済に波及する。",
+      "exam": "1927年金融恐慌・若槻礼次郎内閣・田中義一内閣。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se57",
+      "year": 1927,
+      "date": "1927年",
+      "title": "健康保険法の施行",
+      "kind": "社会経済史",
+      "summary": "1922年制定の健康保険法に基づく医療保険制度が動き始めた。",
+      "change": "労働者の社会保障制度が具体化した。",
+      "exam": "制定1922年・施行1927年。",
+      "level": 2,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se58",
+      "year": 1929,
+      "date": "1929年",
+      "title": "世界恐慌",
+      "kind": "社会経済史",
+      "summary": "米国の株価暴落をきっかけに世界的な不況が進み、日本の輸出・産業にも打撃を与えた。",
+      "change": "日本の昭和恐慌と農村不況の背景。",
+      "exam": "世界恐慌1929年。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se59",
+      "year": 1930,
+      "date": "1930年",
+      "title": "金解禁と昭和恐慌",
+      "kind": "社会経済史",
+      "summary": "浜口雄幸内閣の井上準之助蔵相が金輸出を解禁したが、世界恐慌下でデフレが深刻化した。",
+      "change": "緊縮・金本位制復帰と物価下落の相乗作用を理解。",
+      "exam": "金解禁1930年・井上準之助・昭和恐慌。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se60",
+      "year": 1931,
+      "date": "1931年",
+      "title": "金輸出再禁止",
+      "kind": "社会経済史",
+      "summary": "犬養毅内閣の高橋是清蔵相が金輸出を再禁止し、円安・金融緩和が進んだ。",
+      "change": "金本位制からの離脱と輸出・景気の回復の関係。",
+      "exam": "1931年金輸出再禁止・高橋是清。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se61",
+      "year": 1932,
+      "date": "1932年以降",
+      "title": "高橋財政と積極財政",
+      "kind": "社会経済史",
+      "summary": "高橋是清が公債発行・日銀引受けなどを通じ景気を下支えした。",
+      "change": "財政支出・円安・輸出回復が不況脱出に影響。",
+      "exam": "高橋是清・積極財政・1932年。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se62",
+      "year": 1934,
+      "date": "1930年代",
+      "title": "東北の農村恐慌・欠食児童",
+      "kind": "社会経済史",
+      "summary": "不況と凶作などで農村の生活が悪化し、生活困窮や身売りなどが社会問題となった。",
+      "change": "市場価格の下落と農家所得の減少が結びつく。",
+      "exam": "昭和恐慌・農村恐慌・欠食児童。",
+      "level": 3,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se63",
+      "year": 1937,
+      "date": "1937年",
+      "title": "日中戦争と戦時経済への移行",
+      "kind": "社会経済史",
+      "summary": "戦争長期化に伴い物資・資金・労働力の統制が強化された。",
+      "change": "市場経済の一部が国家統制型の動員体制へ変わる。",
+      "exam": "臨時資金調整法1937年・戦時経済統制。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se64",
+      "year": 1938,
+      "date": "1938年",
+      "title": "国家総動員法",
+      "kind": "社会経済史",
+      "summary": "政府に労働力・物資・企業活動などを広く統制する権限を与えた。",
+      "change": "総力戦が生活と産業を大きく変える。",
+      "exam": "国家総動員法1938年・近衛文麿内閣。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se65",
+      "year": 1939,
+      "date": "1939年",
+      "title": "国民徴用令",
+      "kind": "社会経済史",
+      "summary": "国家総動員法に基づき労働者の戦時動員を可能にした。",
+      "change": "労働市場から国家による労働力配分への転換。",
+      "exam": "国民徴用令1939年。",
+      "level": 3,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se66",
+      "year": 1942,
+      "date": "1942年",
+      "title": "食糧管理法",
+      "kind": "社会経済史",
+      "summary": "政府が米麦などの流通・価格・配給を統制した。",
+      "change": "戦時の統制経済と戦後の食糧供給政策に接続。",
+      "exam": "食糧管理法1942年・配給制。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se67",
+      "year": 1943,
+      "date": "1943年",
+      "title": "軍需会社法と軍需産業",
+      "kind": "社会経済史",
+      "summary": "戦争遂行を優先するため主要企業の生産・管理を軍需へ集中させた。",
+      "change": "政府が産業の生産目標・資源配分へ介入する。",
+      "exam": "軍需会社法1943年・軍需省。",
+      "level": 2,
+      "theme": "産業・技術",
+      "place": "tokyo"
+    },
+    {
+      "id": "se68",
+      "year": 1945,
+      "date": "1945年",
+      "title": "敗戦直後の食糧不足・インフレ",
+      "kind": "社会経済史",
+      "summary": "都市の住宅・工場・流通網が被害を受け、食糧不足と物価高が深刻化した。",
+      "change": "戦後復興はまず生活と生産の再建から始まった。",
+      "exam": "闇市・インフレ・食糧難。",
+      "level": 3,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se69",
+      "year": 1945,
+      "date": "1945年以降",
+      "title": "財閥解体",
+      "kind": "社会経済史",
+      "summary": "占領改革の一環として財閥本社の解体や持株会社の整理などが進められた。",
+      "change": "巨大資本の集中を緩和し、競争環境を再構成する狙い。",
+      "exam": "財閥解体・持株会社整理委員会・GHQ。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se70",
+      "year": 1946,
+      "date": "1946年",
+      "title": "第二次農地改革",
+      "kind": "社会経済史",
+      "summary": "自作農創設特別措置法などにより、地主の貸付農地を買収して小作人へ売り渡した。",
+      "change": "地主制が縮小し、自作農の比率が大きく上昇した。",
+      "exam": "農地改革・1946年・小作地・自作農。",
+      "level": 3,
+      "theme": "土地・租税",
+      "place": "tokyo"
+    },
+    {
+      "id": "se71",
+      "year": 1946,
+      "date": "1946年",
+      "title": "新円切替・金融緊急措置",
+      "kind": "社会経済史",
+      "summary": "旧円紙幣の預入れなどを伴う通貨措置でインフレ抑制を図った。",
+      "change": "戦後の通貨不安と統制政策の試み。",
+      "exam": "新円切替1946年・金融緊急措置令。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se72",
+      "year": 1947,
+      "date": "1947年",
+      "title": "傾斜生産方式",
+      "kind": "社会経済史",
+      "summary": "鉄鋼・石炭など基幹産業へ資材・資金を重点配分し、生産回復を図った。",
+      "change": "基幹産業への集中投資で生産の連鎖的回復を狙う。",
+      "exam": "傾斜生産方式・鉄鋼・石炭。",
+      "level": 3,
+      "theme": "産業・技術",
+      "place": "tokyo"
+    },
+    {
+      "id": "se73",
+      "year": 1947,
+      "date": "1947年",
+      "title": "労働基準法・独占禁止法",
+      "kind": "社会経済史",
+      "summary": "労働条件の最低基準や、公正な競争のための規則が整えられた。",
+      "change": "戦後の労働民主化・経済民主化の法的基盤。",
+      "exam": "労働基準法・独占禁止法ともに1947年。",
+      "level": 3,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se74",
+      "year": 1948,
+      "date": "1948年",
+      "title": "経済安定九原則",
+      "kind": "社会経済史",
+      "summary": "米国側の方針を受けて政府がインフレ収束・財政均衡を目指す政策を進めた。",
+      "change": "統制型復興から安定化政策へ転換。",
+      "exam": "経済安定九原則1948年・ドッジ＝ライン1949年。",
+      "level": 2,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se75",
+      "year": 1949,
+      "date": "1949年",
+      "title": "ドッジ＝ライン",
+      "kind": "社会経済史",
+      "summary": "ドッジの指導の下で超均衡予算、単一為替レート設定など財政金融を引き締めた。",
+      "change": "インフレ抑制とデフレ的な景気悪化の両面を理解。",
+      "exam": "ドッジ＝ライン1949年・1ドル＝360円。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se76",
+      "year": 1949,
+      "date": "1949年",
+      "title": "単一為替レート（1ドル＝360円）",
+      "kind": "社会経済史",
+      "summary": "占領期の経済安定化の一環として、対米ドルの単一為替レートが設定された。",
+      "change": "固定相場制が輸出・輸入価格に影響。",
+      "exam": "1949年1ドル360円・1971年ニクソンショック。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se77",
+      "year": 1950,
+      "date": "1950年",
+      "title": "朝鮮戦争と特需景気",
+      "kind": "社会経済史",
+      "summary": "朝鮮戦争に伴う米軍などの発注が増え、日本の生産・輸出・外貨獲得を後押しした。",
+      "change": "外需拡大が復興の加速につながる。",
+      "exam": "朝鮮特需1950年・警察予備隊。",
+      "level": 3,
+      "theme": "産業・技術",
+      "place": "tokyo"
+    },
+    {
+      "id": "se78",
+      "year": 1951,
+      "date": "1951年",
+      "title": "サンフランシスコ講和と経済復帰",
+      "kind": "社会経済史",
+      "summary": "平和条約調印を経て1952年に主権を回復し、国際経済との関係を再構築した。",
+      "change": "貿易・金融の国際復帰を進める政治的条件。",
+      "exam": "調印1951年・発効1952年。",
+      "level": 2,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se79",
+      "year": 1955,
+      "date": "1955年頃から",
+      "title": "高度経済成長期の始まり",
+      "kind": "社会経済史",
+      "summary": "設備投資・輸出・技術導入などを背景に急速な経済成長が続いた。",
+      "change": "重化学工業化・都市化・所得増大と地域格差が進む。",
+      "exam": "高度経済成長・神武景気・岩戸景気・いざなぎ景気。",
+      "level": 3,
+      "theme": "産業・技術",
+      "place": "tokyo"
+    },
+    {
+      "id": "se80",
+      "year": 1956,
+      "date": "1956年",
+      "title": "「もはや戦後ではない」",
+      "kind": "社会経済史",
+      "summary": "経済白書が戦後復興段階を脱したことを示す表現を用いた。",
+      "change": "復興から成長への課題転換を象徴する。",
+      "exam": "1956年経済白書・「もはや戦後ではない」。",
+      "level": 3,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se81",
+      "year": 1958,
+      "date": "1958年",
+      "title": "岩戸景気と耐久消費財の普及",
+      "kind": "社会経済史",
+      "summary": "家電製品などの消費が拡大し、三種の神器と呼ばれる製品が家庭に浸透した。",
+      "change": "大量生産・大量消費と生活水準の変化。",
+      "exam": "白黒テレビ・洗濯機・冷蔵庫。",
+      "level": 3,
+      "theme": "産業・技術",
+      "place": "tokyo"
+    },
+    {
+      "id": "se82",
+      "year": 1960,
+      "date": "1960年",
+      "title": "国民所得倍増計画",
+      "kind": "社会経済史",
+      "summary": "池田勇人内閣が実質国民所得を10年で倍増させる目標を掲げ、成長政策を進めた。",
+      "change": "所得拡大・産業高度化・社会資本整備を促進。",
+      "exam": "国民所得倍増計画1960年・池田勇人。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se83",
+      "year": 1961,
+      "date": "1961年",
+      "title": "国民皆保険・皆年金の実現",
+      "kind": "社会経済史",
+      "summary": "医療保険・公的年金の全国的な加入基盤が整えられた。",
+      "change": "成長に伴う社会保障制度の拡充。",
+      "exam": "1961年国民皆保険・皆年金。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se84",
+      "year": 1964,
+      "date": "1964年",
+      "title": "東海道新幹線の開業",
+      "kind": "社会経済史",
+      "summary": "東京・新大阪間を結ぶ高速鉄道が開業し、移動や都市・企業の活動を変えた。",
+      "change": "東京五輪とともに高度経済成長の社会基盤を象徴。",
+      "exam": "東海道新幹線・東京五輪1964年。",
+      "level": 3,
+      "theme": "商業・流通",
+      "place": "tokyo"
+    },
+    {
+      "id": "se85",
+      "year": 1965,
+      "date": "1965〜1970年",
+      "title": "いざなぎ景気",
+      "kind": "社会経済史",
+      "summary": "長期的な好況で自動車・家電・設備投資などが成長した。",
+      "change": "大量生産・消費の拡大が日本の産業構造を変えた。",
+      "exam": "いざなぎ景気・重化学工業化・3C。",
+      "level": 3,
+      "theme": "産業・技術",
+      "place": "tokyo"
+    },
+    {
+      "id": "se86",
+      "year": 1967,
+      "date": "1967年",
+      "title": "公害対策基本法と公害問題",
+      "kind": "社会経済史",
+      "summary": "産業集積による大気・水質汚染などを受け、公害対策の基本法が制定された。",
+      "change": "経済成長の社会的費用と住民の権利が重要な課題となった。",
+      "exam": "四大公害病・公害対策基本法・1970年公害国会。",
+      "level": 3,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se87",
+      "year": 1968,
+      "date": "1968年",
+      "title": "国民総生産が資本主義国で第2位",
+      "kind": "社会経済史",
+      "summary": "日本のGNPが当時の資本主義諸国で米国に次ぐ規模となった。",
+      "change": "経済規模と一人あたり所得・生活の質は別指標。",
+      "exam": "1968年GNP資本主義国第2位。",
+      "level": 3,
+      "theme": "産業・技術",
+      "place": "tokyo"
+    },
+    {
+      "id": "se88",
+      "year": 1971,
+      "date": "1971年",
+      "title": "ニクソンショック",
+      "kind": "社会経済史",
+      "summary": "米国がドルの金兌換停止を発表し、戦後の固定相場制が揺らいだ。",
+      "change": "360円固定相場の終焉と円の変動相場制への移行。",
+      "exam": "1971年ニクソンショック・1973年変動相場制移行。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se89",
+      "year": 1972,
+      "date": "1972年",
+      "title": "日本列島改造論と開発",
+      "kind": "社会経済史",
+      "summary": "田中角栄が高速交通網・地方開発を構想し、列島の開発政策への関心を高めた。",
+      "change": "国土開発が地方経済・地価に影響。",
+      "exam": "日本列島改造論・田中角栄。",
+      "level": 3,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se90",
+      "year": 1973,
+      "date": "1973年",
+      "title": "変動相場制への移行",
+      "kind": "社会経済史",
+      "summary": "日本は固定相場制から変動相場制へ移った。",
+      "change": "為替変動が貿易・産業・物価に影響する。",
+      "exam": "1973年変動相場制・1971年ニクソンショック。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se91",
+      "year": 1973,
+      "date": "1973年",
+      "title": "第一次石油危機",
+      "kind": "社会経済史",
+      "summary": "第4次中東戦争を契機に原油価格が急騰し、日本は物価高と景気停滞に直面した。",
+      "change": "高度成長から安定成長への転換点。",
+      "exam": "第一次石油危機1973年・狂乱物価。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se92",
+      "year": 1974,
+      "date": "1974年",
+      "title": "戦後初のマイナス成長",
+      "kind": "社会経済史",
+      "summary": "第一次石油危機の影響で日本経済は実質成長率がマイナスとなった。",
+      "change": "成長モデルとエネルギー政策の見直しが進む。",
+      "exam": "1974年戦後初のマイナス成長。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se93",
+      "year": 1979,
+      "date": "1979年",
+      "title": "第二次石油危機",
+      "kind": "社会経済史",
+      "summary": "イラン革命などを背景に原油価格が上昇し、エネルギー節約・産業転換が進んだ。",
+      "change": "省エネ型・知識集約型産業への転換。",
+      "exam": "第二次石油危機1979年・省エネルギー。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se94",
+      "year": 1985,
+      "date": "1985年",
+      "title": "プラザ合意",
+      "kind": "社会経済史",
+      "summary": "主要5カ国がドル高是正に向け協調することを確認し、急速な円高が進んだ。",
+      "change": "円高不況と金融緩和が後の資産価格上昇に関係。",
+      "exam": "プラザ合意1985年・G5・円高。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se95",
+      "year": 1986,
+      "date": "1986〜1991年頃",
+      "title": "バブル経済の形成",
+      "kind": "社会経済史",
+      "summary": "金融緩和・土地や株式への投資拡大などを背景に資産価格が上昇した。",
+      "change": "実体経済からかけ離れた資産価格上昇と金融リスク。",
+      "exam": "バブル経済・地価・株価。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se96",
+      "year": 1989,
+      "date": "1989年",
+      "title": "消費税の導入（3％）",
+      "kind": "社会経済史",
+      "summary": "消費税法（1988年成立）に基づき1989年4月から3％の消費税が導入された。",
+      "change": "間接税の拡大と税制の構造転換を理解。",
+      "exam": "竹下登内閣・1989年導入3％。",
+      "level": 3,
+      "theme": "土地・租税",
+      "place": "tokyo"
+    },
+    {
+      "id": "se97",
+      "year": 1989,
+      "date": "1989年末",
+      "title": "株価のピークとバブルの転換点",
+      "kind": "社会経済史",
+      "summary": "日経平均株価が1989年末に当時の最高値をつけた後、株価の下落が進んだ。",
+      "change": "資産価格変動が投資・金融に波及する。",
+      "exam": "1989年末株価ピーク・1990年代のバブル崩壊。",
+      "level": 2,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se98",
+      "year": 1991,
+      "date": "1991年頃",
+      "title": "バブル崩壊と不良債権問題",
+      "kind": "社会経済史",
+      "summary": "株価・地価の下落が進み、銀行・企業に不良債権が積み上がった。",
+      "change": "貸し渋り・投資抑制などが景気低迷を長期化させた。",
+      "exam": "バブル崩壊・失われた10年。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se99",
+      "year": 1993,
+      "date": "1993年",
+      "title": "環境基本法",
+      "kind": "社会経済史",
+      "summary": "公害対策だけでなく地球環境保全などを含む環境政策の基本枠組みが整えられた。",
+      "change": "産業・経済活動と環境政策の調整が課題となる。",
+      "exam": "環境基本法1993年・公害対策基本法1967年。",
+      "level": 2,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se100",
+      "year": 1995,
+      "date": "1995年",
+      "title": "阪神・淡路大震災と都市経済",
+      "kind": "社会経済史",
+      "summary": "大震災が都市インフラ・物流・産業に大きな影響を及ぼした。",
+      "change": "都市への機能集中と災害リスク・復興投資の問題。",
+      "exam": "阪神・淡路大震災1995年・ボランティア。",
+      "level": 2,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se101",
+      "year": 1997,
+      "date": "1997年",
+      "title": "消費税率の引上げ（5％）",
+      "kind": "社会経済史",
+      "summary": "消費税率が3％から5％へ引き上げられた。",
+      "change": "家計消費・財政・社会保障の関係を考える。",
+      "exam": "消費税3％1989→5％1997→8％2014。",
+      "level": 3,
+      "theme": "土地・租税",
+      "place": "tokyo"
+    },
+    {
+      "id": "se102",
+      "year": 1997,
+      "date": "1997年",
+      "title": "アジア通貨危機と金融不安",
+      "kind": "社会経済史",
+      "summary": "アジア通貨危機の影響なども重なり、日本では金融機関・証券会社の破綻が相次いだ。",
+      "change": "金融の国際化と信用不安の連鎖。",
+      "exam": "山一證券自主廃業・北海道拓殖銀行破綻1997年。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se103",
+      "year": 1998,
+      "date": "1998年",
+      "title": "金融再生関連法の整備",
+      "kind": "社会経済史",
+      "summary": "金融機関の破綻処理・公的資金注入など危機対応の枠組みが整備された。",
+      "change": "不良債権問題への対応と金融システム安定化。",
+      "exam": "金融再生法・早期健全化法1998年。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se104",
+      "year": 2000,
+      "date": "2000年",
+      "title": "介護保険制度の開始",
+      "kind": "社会経済史",
+      "summary": "社会保険方式で高齢者の介護を支える制度が始まった。",
+      "change": "少子高齢化による家族・地域・社会保障の変化。",
+      "exam": "介護保険法1997年成立→2000年施行。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se105",
+      "year": 2001,
+      "date": "2001年",
+      "title": "日本銀行の量的緩和政策開始",
+      "kind": "社会経済史",
+      "summary": "デフレや景気低迷への対応として日銀が量的緩和政策を開始した。",
+      "change": "物価下落・金融政策・景気回復の難しさを考える。",
+      "exam": "量的緩和政策2001年。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se106",
+      "year": 2002,
+      "date": "2002年",
+      "title": "不良債権処理の加速",
+      "kind": "社会経済史",
+      "summary": "金融再生プログラムなどを通じて銀行の不良債権処理が推進された。",
+      "change": "金融機関の健全化と企業・雇用への影響。",
+      "exam": "金融再生プログラム2002年・竹中平蔵。",
+      "level": 2,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se107",
+      "year": 2005,
+      "date": "2005年",
+      "title": "郵政民営化関連法の成立",
+      "kind": "社会経済史",
+      "summary": "郵政事業の民営化を定める法案が成立し、2007年に民営化が始まった。",
+      "change": "公共サービス・金融・政府の役割をめぐる改革。",
+      "exam": "郵政民営化・小泉純一郎・2007年開始。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se108",
+      "year": 2007,
+      "date": "2007年",
+      "title": "非正規雇用と労働市場の変化",
+      "kind": "社会経済史",
+      "summary": "派遣・パートなど多様な雇用形態が拡大し、雇用安定・格差が社会問題となった。",
+      "change": "産業構造の変化が労働者の生活保障に影響。",
+      "exam": "非正規雇用・就職氷河期・格差。",
+      "level": 2,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se109",
+      "year": 2008,
+      "date": "2008年",
+      "title": "リーマンショック",
+      "kind": "社会経済史",
+      "summary": "米国発の金融危機が世界に広がり、日本の輸出・製造業・雇用にも打撃を与えた。",
+      "change": "グローバル化した金融・輸出市場の連動。",
+      "exam": "リーマンショック2008年・世界金融危機。",
+      "level": 3,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se110",
+      "year": 2011,
+      "date": "2011年",
+      "title": "東日本大震災と供給網の寸断",
+      "kind": "社会経済史",
+      "summary": "震災・原発事故により電力・物流・部品供給網が被害を受け、復興が課題となった。",
+      "change": "災害とサプライチェーンの相互依存を理解。",
+      "exam": "東日本大震災2011年・サプライチェーン。",
+      "level": 3,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    },
+    {
+      "id": "se111",
+      "year": 2013,
+      "date": "2013年",
+      "title": "アベノミクスと金融・財政政策",
+      "kind": "社会経済史",
+      "summary": "安倍政権が金融緩和・機動的財政政策・成長戦略を掲げた。",
+      "change": "物価・雇用・賃金などへの影響は複数の指標から評価する。",
+      "exam": "アベノミクス・三本の矢・異次元緩和。",
+      "level": 3,
+      "theme": "経済政策・社会保障",
+      "place": "tokyo"
+    },
+    {
+      "id": "se112",
+      "year": 2014,
+      "date": "2014年",
+      "title": "消費税率の引上げ（8％）",
+      "kind": "社会経済史",
+      "summary": "消費税率が5％から8％へ引き上げられた。",
+      "change": "税収・社会保障・消費動向をつなげて考える。",
+      "exam": "消費税8％2014年。",
+      "level": 3,
+      "theme": "土地・租税",
+      "place": "tokyo"
+    },
+    {
+      "id": "se113",
+      "year": 2016,
+      "date": "2016年",
+      "title": "日本銀行のマイナス金利政策",
+      "kind": "社会経済史",
+      "summary": "日本銀行が一部の当座預金残高にマイナス金利を適用する政策を導入した。",
+      "change": "長期停滞・低物価への金融政策上の対応。",
+      "exam": "マイナス金利政策2016年。",
+      "level": 2,
+      "theme": "貨幣・金融",
+      "place": "tokyo"
+    },
+    {
+      "id": "se114",
+      "year": 2018,
+      "date": "2018年",
+      "title": "働き方改革関連法の成立",
+      "kind": "社会経済史",
+      "summary": "時間外労働の上限規制などを含む労働関連法の改正が成立した。",
+      "change": "成長・雇用・生活時間・生産性をめぐる制度改革。",
+      "exam": "働き方改革関連法2018年成立・施行は規定により異なる。",
+      "level": 3,
+      "theme": "労働・生活",
+      "place": "tokyo"
+    }
+  ],
+  "cities": {
+    "tokyo": {
+      "name": "東京",
+      "lon": 139.692,
+      "lat": 35.689
+    },
+    "edo": {
+      "name": "江戸",
+      "lon": 139.692,
+      "lat": 35.689
+    },
+    "kyoto": {
+      "name": "京都",
+      "lon": 135.768,
+      "lat": 35.012
+    },
+    "nagasaki": {
+      "name": "長崎",
+      "lon": 129.873,
+      "lat": 32.75
+    },
+    "yokohama": {
+      "name": "横浜",
+      "lon": 139.638,
+      "lat": 35.443
+    },
+    "uraga": {
+      "name": "浦賀",
+      "lon": 139.718,
+      "lat": 35.242
+    },
+    "nemuro": {
+      "name": "根室",
+      "lon": 145.583,
+      "lat": 43.33
+    },
+    "shimoda": {
+      "name": "下田",
+      "lon": 138.944,
+      "lat": 34.68
+    },
+    "kagoshima": {
+      "name": "鹿児島",
+      "lon": 130.558,
+      "lat": 31.597
+    },
+    "shimonoseki": {
+      "name": "下関",
+      "lon": 130.94,
+      "lat": 33.958
+    },
+    "okinawa": {
+      "name": "沖縄・那覇",
+      "lon": 127.68,
+      "lat": 26.212
+    },
+    "hiroshima": {
+      "name": "広島",
+      "lon": 132.459,
+      "lat": 34.385
+    },
+    "toyama": {
+      "name": "富山",
+      "lon": 137.213,
+      "lat": 36.696
+    },
+    "yaizu": {
+      "name": "焼津",
+      "lon": 138.323,
+      "lat": 34.866
+    },
+    "ogasawara": {
+      "name": "小笠原諸島",
+      "lon": 142.2,
+      "lat": 27.095
+    },
+    "fukushima": {
+      "name": "福島第一原発",
+      "lon": 141.032,
+      "lat": 37.422
+    },
+    "beijing": {
+      "name": "北京",
+      "lon": 116.407,
+      "lat": 39.904
+    },
+    "guangzhou": {
+      "name": "広州",
+      "lon": 113.264,
+      "lat": 23.129
+    },
+    "nanjing": {
+      "name": "南京",
+      "lon": 118.797,
+      "lat": 32.059
+    },
+    "tianjin": {
+      "name": "天津",
+      "lon": 117.2,
+      "lat": 39.084
+    },
+    "wuhan": {
+      "name": "武漢",
+      "lon": 114.305,
+      "lat": 30.593
+    },
+    "shenyang": {
+      "name": "瀋陽",
+      "lon": 123.431,
+      "lat": 41.805
+    },
+    "harbin": {
+      "name": "ハルビン",
+      "lon": 126.535,
+      "lat": 45.803
+    },
+    "portarthur": {
+      "name": "旅順",
+      "lon": 121.257,
+      "lat": 38.808
+    },
+    "seoul": {
+      "name": "ソウル・漢城",
+      "lon": 126.978,
+      "lat": 37.566
+    },
+    "pyongyang": {
+      "name": "平壌",
+      "lon": 125.754,
+      "lat": 39.04
+    },
+    "hanoi": {
+      "name": "ハノイ",
+      "lon": 105.834,
+      "lat": 21.027
+    },
+    "saigon": {
+      "name": "サイゴン",
+      "lon": 106.63,
+      "lat": 10.823
+    },
+    "jakarta": {
+      "name": "ジャカルタ・バタヴィア",
+      "lon": 106.845,
+      "lat": -6.208
+    },
+    "singapore": {
+      "name": "シンガポール",
+      "lon": 103.82,
+      "lat": 1.352
+    },
+    "bangkok": {
+      "name": "バンコク",
+      "lon": 100.502,
+      "lat": 13.756
+    },
+    "yangon": {
+      "name": "ヤンゴン",
+      "lon": 96.157,
+      "lat": 16.866
+    },
+    "delhi": {
+      "name": "デリー",
+      "lon": 77.209,
+      "lat": 28.613
+    },
+    "bombay": {
+      "name": "ムンバイ・ボンベイ",
+      "lon": 72.878,
+      "lat": 19.076
+    },
+    "manila": {
+      "name": "マニラ",
+      "lon": 120.985,
+      "lat": 14.599
+    },
+    "london": {
+      "name": "ロンドン",
+      "lon": -0.128,
+      "lat": 51.507
+    },
+    "manchester": {
+      "name": "マンチェスター",
+      "lon": -2.242,
+      "lat": 53.48
+    },
+    "paris": {
+      "name": "パリ",
+      "lon": 2.352,
+      "lat": 48.857
+    },
+    "rome": {
+      "name": "ローマ",
+      "lon": 12.496,
+      "lat": 41.902
+    },
+    "berlin": {
+      "name": "ベルリン",
+      "lon": 13.405,
+      "lat": 52.52
+    },
+    "madrid": {
+      "name": "マドリード",
+      "lon": -3.703,
+      "lat": 40.417
+    },
+    "geneva": {
+      "name": "ジュネーヴ",
+      "lon": 6.143,
+      "lat": 46.205
+    },
+    "brussels": {
+      "name": "ブリュッセル",
+      "lon": 4.352,
+      "lat": 50.847
+    },
+    "sarajevo": {
+      "name": "サラエボ",
+      "lon": 18.414,
+      "lat": 43.856
+    },
+    "vienna": {
+      "name": "ウィーン",
+      "lon": 16.374,
+      "lat": 48.209
+    },
+    "locarno": {
+      "name": "ロカルノ",
+      "lon": 8.798,
+      "lat": 46.167
+    },
+    "potsdam": {
+      "name": "ポツダム",
+      "lon": 13.065,
+      "lat": 52.4
+    },
+    "washington": {
+      "name": "ワシントンD.C.",
+      "lon": -77.037,
+      "lat": 38.907
+    },
+    "newyork": {
+      "name": "ニューヨーク",
+      "lon": -74.006,
+      "lat": 40.713
+    },
+    "philadelphia": {
+      "name": "フィラデルフィア",
+      "lon": -75.165,
+      "lat": 39.952
+    },
+    "sanfrancisco": {
+      "name": "サンフランシスコ",
+      "lon": -122.419,
+      "lat": 37.775
+    },
+    "honolulu": {
+      "name": "真珠湾・ホノルル",
+      "lon": -157.97,
+      "lat": 21.35
+    },
+    "havana": {
+      "name": "ハバナ",
+      "lon": -82.366,
+      "lat": 23.113
+    },
+    "mexico": {
+      "name": "メキシコシティ",
+      "lon": -99.133,
+      "lat": 19.433
+    },
+    "petersburg": {
+      "name": "サンクトペテルブルク",
+      "lon": 30.336,
+      "lat": 59.931
+    },
+    "moscow": {
+      "name": "モスクワ",
+      "lon": 37.618,
+      "lat": 55.756
+    },
+    "kyiv": {
+      "name": "キーウ",
+      "lon": 30.524,
+      "lat": 50.451
+    },
+    "chernobyl": {
+      "name": "チェルノブイリ",
+      "lon": 30.099,
+      "lat": 51.273
+    },
+    "crimea": {
+      "name": "クリミア半島",
+      "lon": 34.1,
+      "lat": 44.95
+    },
+    "istanbul": {
+      "name": "イスタンブル",
+      "lon": 28.978,
+      "lat": 41.008
+    },
+    "ankara": {
+      "name": "アンカラ",
+      "lon": 32.86,
+      "lat": 39.933
+    },
+    "cairo": {
+      "name": "カイロ",
+      "lon": 31.236,
+      "lat": 30.044
+    },
+    "suez": {
+      "name": "スエズ運河",
+      "lon": 32.551,
+      "lat": 30.055
+    },
+    "tehran": {
+      "name": "テヘラン",
+      "lon": 51.389,
+      "lat": 35.689
+    },
+    "baghdad": {
+      "name": "バグダード",
+      "lon": 44.366,
+      "lat": 33.313
+    },
+    "jerusalem": {
+      "name": "エルサレム",
+      "lon": 35.214,
+      "lat": 31.768
+    },
+    "kuwait": {
+      "name": "クウェート",
+      "lon": 47.977,
+      "lat": 29.375
+    },
+    "kabul": {
+      "name": "カブール",
+      "lon": 69.207,
+      "lat": 34.556
+    },
+    "tunis": {
+      "name": "チュニス",
+      "lon": 10.181,
+      "lat": 36.806
+    },
+    "pretoria": {
+      "name": "プレトリア",
+      "lon": 28.187,
+      "lat": -25.747
+    },
+    "bikini": {
+      "name": "ビキニ環礁",
+      "lon": 165.38,
+      "lat": 11.593
+    }
+  },
+  "regions": {
+    "china": "中国",
+    "korea": "朝鮮・モンゴル",
+    "seasia": "南・東南アジア",
+    "east": "東欧・ロシア",
+    "west": "西ヨーロッパ",
+    "america": "アメリカ",
+    "westasia": "西アジア・アフリカ"
+  },
+  "relationLabels": {
+    "direct": "直接作用",
+    "background": "国際的背景",
+    "chain": "波及・連鎖",
+    "compare": "同時代比較",
+    "outbound": "日本から世界"
+  }
+}
