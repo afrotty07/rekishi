@@ -1,0 +1,78 @@
+[
+  {
+    "id": "fig-hokusai",
+    "title": "富嶽三十六景・神奈川沖浪裏",
+    "author": "葛飾北斎",
+    "period": "化政文化",
+    "year": "1830〜32年頃",
+    "source": "The Metropolitan Museum of Art（Public Domain）",
+    "url": "https://www.metmuseum.org/art/collection/search/39799",
+    "image": "https://images.metmuseum.org/CRDImages/as/original/DP141042.jpg",
+    "hint": "大波と小さな富士山、北斎の風景版画。",
+    "choices": [
+      "葛飾北斎",
+      "歌川広重",
+      "東洲斎写楽",
+      "喜多川歌麿"
+    ],
+    "correct": 0,
+    "explain": "大波の向こうに富士山が見える「神奈川沖浪裏」。葛飾北斎の『富嶽三十六景』の一図。"
+  },
+  {
+    "id": "fig-hiroshige",
+    "title": "東海道五十三次・庄野 白雨",
+    "author": "歌川広重",
+    "period": "化政文化",
+    "year": "1833〜34年頃",
+    "source": "The Metropolitan Museum of Art（Public Domain）",
+    "url": "https://www.metmuseum.org/art/collection/search/36967",
+    "image": "https://images.metmuseum.org/CRDImages/as/original/DP122226.jpg",
+    "hint": "街道を行く人々と斜めの雨線。広重の東海道の風景。",
+    "choices": [
+      "葛飾北斎",
+      "歌川広重",
+      "菱川師宣",
+      "尾形光琳"
+    ],
+    "correct": 1,
+    "explain": "「庄野 白雨」は広重の『東海道五十三次』に属する。雨線と街道風景に注目。"
+  },
+  {
+    "id": "fig-sharaku",
+    "title": "三代目大谷鬼次の奴江戸兵衛",
+    "author": "東洲斎写楽",
+    "period": "宝暦・天明文化",
+    "year": "1794年",
+    "source": "The Metropolitan Museum of Art（Public Domain）",
+    "url": "https://www.metmuseum.org/art/collection/search/37358",
+    "image": "https://images.metmuseum.org/CRDImages/as/original/DP130228.jpg",
+    "hint": "歌舞伎役者の表情と手の動きを強調した役者大首絵。",
+    "choices": [
+      "喜多川歌麿",
+      "東洲斎写楽",
+      "鈴木春信",
+      "歌川広重"
+    ],
+    "correct": 1,
+    "explain": "東洲斎写楽の役者絵（寛政6年）。歌麿の美人大首絵と被写体が異なる。"
+  },
+  {
+    "id": "fig-utamaro",
+    "title": "湯上がりの女性",
+    "author": "喜多川歌麿",
+    "period": "宝暦・天明文化",
+    "year": "1790年代",
+    "source": "The Metropolitan Museum of Art（Public Domain）",
+    "url": "https://www.metmuseum.org/art/collection/search/36623",
+    "image": "https://images.metmuseum.org/CRDImages/as/original/DP135573.jpg",
+    "hint": "顔を大きくとらえた女性像。美人大首絵と心理表現が特徴。",
+    "choices": [
+      "東洲斎写楽",
+      "鈴木春信",
+      "喜多川歌麿",
+      "葛飾北斎"
+    ],
+    "correct": 2,
+    "explain": "喜多川歌麿は美人大首絵の代表。写楽は歌舞伎役者を主に描いた。"
+  }
+]
