@@ -4,7 +4,7 @@ const $=(s,root=document)=>root.querySelector(s), $$=(s,root=document)=>Array.fr
 const esc=v=>String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const PERIODS=[...new Set(ENTRIES.map(e=>e.period))].sort((a,b)=>Math.min(...ENTRIES.filter(e=>e.period===a).map(x=>x.order))-Math.min(...ENTRIES.filter(e=>e.period===b).map(x=>x.order)));
 const THEMES=[...new Set(ENTRIES.map(e=>e.theme))];
-const STATE={period:'すべて',theme:'すべて',q:'',core:false,saved:false,blind:false,desc:false};
+const STATE={periods:new Set(),themes:new Set(),q:'',core:false,saved:false,blind:false,desc:false};
 const LS={saved:'culture-exam-saved-v2',wrong:'culture-exam-missed-v2',stats:'culture-exam-stats-v2'};
 function readSet(key){try{let j=JSON.parse(localStorage.getItem(key)||'[]');return new Set(Array.isArray(j)?j:[])}catch{return new Set()}}
 function saveSet(key,set){try{localStorage.setItem(key,JSON.stringify([...set]))}catch{}}
@@ -19,17 +19,17 @@ function activate(name,scroll=false){
 document.addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(b)activate(b.dataset.tab,true)});
 const normalize=s=>String(s??'').normalize('NFKC').toLowerCase().replace(/\s+/g,'');
 function matches(e){
- if(STATE.period!=='すべて'&&e.period!==STATE.period)return false;
- if(STATE.theme!=='すべて'&&e.theme!==STATE.theme)return false;
+ if(STATE.periods.size&&!STATE.periods.has(e.period))return false;
+ if(STATE.themes.size&&![...(e.themes||[e.theme])].some(t=>STATE.themes.has(t)))return false;
  if(STATE.core&&e.level!==3)return false;
  if(STATE.saved&&!starred.has(e.id))return false;
- if(STATE.q&&!normalize([e.title,e.person,e.work,e.year,e.exam,e.context,e.trap,e.period,e.theme].join(' ')).includes(normalize(STATE.q)))return false;
+ if(STATE.q&&!normalize([e.title,e.person,e.work,e.year,e.exam,e.context,e.trap,e.period,e.theme,...(e.themes||[])].join(' ')).includes(normalize(STATE.q)))return false;
  return true;
 }
 function listEvents(){return ENTRIES.filter(matches).sort((a,b)=>STATE.desc?b.order-a.order:a.order-b.order)}
 function renderFilters(){
- $('#era-menu').innerHTML=['すべて',...PERIODS].map(p=>`<button class="era-item ${p===STATE.period?'active':''}" type="button" data-era="${esc(p)}" aria-pressed="${p===STATE.period}"><span>${esc(p)}</span><span>${p==='すべて'?ENTRIES.length:ENTRIES.filter(x=>x.period===p).length}</span></button>`).join('');
- $('#theme-menu').innerHTML=['すべて',...THEMES].map(t=>`<button class="chip ${t===STATE.theme?'active':''}" type="button" data-theme="${esc(t)}" aria-pressed="${t===STATE.theme}">${esc(t)}</button>`).join('');
+ $('#era-menu').innerHTML=PERIODS.map(p=>`<label class="era-item ${STATE.periods.has(p)?'selected':''}"><input type="checkbox" data-era="${esc(p)}" ${STATE.periods.has(p)?'checked':''}><span class="era-text">${esc(p)}</span><span>${ENTRIES.filter(x=>x.period===p).length}</span></label>`).join('');
+ $('#theme-menu').innerHTML=THEMES.map(t=>`<label class="chip ${STATE.themes.has(t)?'selected':''}"><input type="checkbox" data-theme="${esc(t)}" ${STATE.themes.has(t)?'checked':''}><span>${esc(t)}</span></label>`).join('');
  for(const [id,on] of [['core-only',STATE.core],['saved-only',STATE.saved],['blind-toggle',STATE.blind]]){$('#'+id).classList.toggle('active',on);$('#'+id).setAttribute('aria-pressed',String(on))}
  $('#sort').value=STATE.desc?'desc':'asc';
 }
@@ -42,37 +42,112 @@ function detail(e){
 function item(e){
  const hid=STATE.blind&&!revealed.has(e.id);
  const priorities=['','★','★★','★★★'];
+ const rel=(e.themes||[e.theme]).length>1?'<span class="classification-badge">仏教関連</span>':'';
  const person=(e.person==='作者未詳'||e.person==='作者不詳')?e.person:e.person;
- return `<article class="item ${e.level===3?'highlight':'low'} ${hid?'answer-hidden':'answer-visible'}" data-entry="${esc(e.id)}"><div class="event-row"><div class="event-meta"><span class="date">${esc(e.year)}</span><span class="field">${esc(e.theme)}</span><span class="priority" title="編集上の学習優先度">${priorities[e.level]}</span><button class="save ${starred.has(e.id)?'saved':''}" data-save="${esc(e.id)}" type="button" aria-pressed="${starred.has(e.id)}" aria-label="${esc(e.title)}を復習用に保存">${starred.has(e.id)?'★':'☆'}</button></div><h4>${esc(e.title)}</h4><p class="pairing"><strong>人物</strong>：<b>${esc(person)}</b><span style="color:#c5cdce;margin:0 6px">/</span><strong>作品・史料</strong>：<b>${esc(e.work)}</b></p><p class="exam-note"><span class="detail-label">EXAM POINT</span>${esc(e.exam)}</p>${STATE.blind?`<button class="show-answer" data-reveal="${esc(e.id)}" type="button">答えを表示する</button>`:''}${detail(e)}</div></article>`;
+ return `<article class="item ${e.level===3?'highlight':'low'} ${hid?'answer-hidden':'answer-visible'}" data-entry="${esc(e.id)}"><div class="event-row"><div class="event-meta"><span class="date">${esc(e.year)}</span><span class="field">${esc(e.theme)}</span><span class="priority" title="編集上の学習優先度">${priorities[e.level]}</span>${rel}<button class="save ${starred.has(e.id)?'saved':''}" data-save="${esc(e.id)}" type="button" aria-pressed="${starred.has(e.id)}" aria-label="${esc(e.title)}を復習用に保存">${starred.has(e.id)?'★':'☆'}</button></div><h4>${esc(e.title)}</h4><p class="pairing"><strong>人物</strong>：<b>${esc(person)}</b><span style="color:#c5cdce;margin:0 6px">/</span><strong>作品・史料</strong>：<b>${esc(e.work)}</b></p><p class="exam-note"><span class="detail-label">EXAM POINT</span>${esc(e.exam)}</p>${STATE.blind?`<button class="show-answer" data-reveal="${esc(e.id)}" type="button">答えを表示する</button>`:''}<div class="art-actions">${e.hasVisual?`<button class="view-art" data-art="${esc(e.id)}" type="button" aria-label="${esc(e.title)}の画像を表示">▣ 作品・建築の図版を見る →</button>`:''}</div>${detail(e)}</div></article>`;
 }
 function renderTimeline(){
  renderFilters();const es=listEvents();$('#result-count').textContent=`${es.length}件 / 全${ENTRIES.length}件`;
- const labels=[STATE.period!=='すべて'?STATE.period:null,STATE.theme!=='すべて'?STATE.theme:null,STATE.core?'基礎核のみ':null,STATE.saved?'保存済みのみ':null,STATE.q?`検索：${STATE.q}`:null].filter(Boolean);
+ const labels=[STATE.periods.size?`文化：${[...STATE.periods].join('・')}`:null,STATE.themes.size?`分野：${[...STATE.themes].join('・')}`:null,STATE.core?'基礎核のみ':null,STATE.saved?'保存済みのみ':null,STATE.q?`検索：${STATE.q}`:null].filter(Boolean);
  $('#filter-status').textContent=labels.length?labels.join(' ・ '):'文化区分をまたいで表示中';
  if(!es.length){$('#timeline').innerHTML='<div class="empty">一致する文化事項がありません。条件を変更してください。</div>';return}
  const groups=STATE.desc?[...PERIODS].reverse():PERIODS;
  $('#timeline').innerHTML=groups.map(p=>{const batch=es.filter(e=>e.period===p);if(!batch.length)return '';
  return `<section class="period-block"><div class="period-heading"><span class="period-name">CULTURE</span><h3>${esc(p)}</h3><span class="flowline"></span><small>${batch.length}項目</small></div><div class="timeline">${batch.map(item).join('')}</div></section>`}).join('');
 }
-$('#era-menu').addEventListener('click',e=>{const b=e.target.closest('[data-era]');if(b){STATE.period=b.dataset.era;renderTimeline()}});
-$('#theme-menu').addEventListener('click',e=>{const b=e.target.closest('[data-theme]');if(b){STATE.theme=b.dataset.theme;renderTimeline()}});
+$('#era-menu').addEventListener('change',e=>{const b=e.target.closest('input[data-era]');if(!b)return;b.checked?STATE.periods.add(b.dataset.era):STATE.periods.delete(b.dataset.era);renderTimeline()});
+$('#theme-menu').addEventListener('change',e=>{const b=e.target.closest('input[data-theme]');if(!b)return;b.checked?STATE.themes.add(b.dataset.theme):STATE.themes.delete(b.dataset.theme);renderTimeline()});
 $('#search').addEventListener('input',e=>{STATE.q=e.target.value;renderTimeline()});
 $('#core-only').addEventListener('click',()=>{STATE.core=!STATE.core;renderTimeline()});
 $('#saved-only').addEventListener('click',()=>{STATE.saved=!STATE.saved;renderTimeline()});
 $('#blind-toggle').addEventListener('click',()=>{STATE.blind=!STATE.blind;revealed.clear();renderTimeline()});
 $('#sort').addEventListener('change',e=>{STATE.desc=e.target.value==='desc';renderTimeline()});
-$('#clear').addEventListener('click',()=>{Object.assign(STATE,{period:'すべて',theme:'すべて',q:'',core:false,saved:false,blind:false,desc:false});$('#search').value='';revealed.clear();renderTimeline()});
+$('#clear').addEventListener('click',()=>{Object.assign(STATE,{periods:new Set(),themes:new Set(),q:'',core:false,saved:false,blind:false,desc:false});$('#search').value='';revealed.clear();renderTimeline()});
 $('#timeline').addEventListener('click',e=>{
  const b=e.target.closest('[data-save]');if(b){let id=b.dataset.save;starred.has(id)?starred.delete(id):starred.add(id);saveSet(LS.saved,starred);b.classList.toggle('saved',starred.has(id));b.setAttribute('aria-pressed',String(starred.has(id)));b.textContent=starred.has(id)?'★':'☆';if(STATE.saved)renderTimeline();return}
  const r=e.target.closest('[data-reveal]');if(r){const id=r.dataset.reveal;revealed.add(id);const x=r.closest('.item');x.classList.remove('answer-hidden');x.classList.add('answer-visible');r.remove();}
 });
 $('#csv-download').addEventListener('click',()=>{
- const head=['文化区分','年代','分野','文化事項','人物','代表作品・史料','入試ポイント','ひっかけ','背景・変化','学習優先度'];
- const rows=listEvents().map(e=>[e.period,e.year,e.theme,e.title,e.person,e.work,e.exam,e.trap,e.context,e.level]);
+ const head=['文化区分','年代','主分野','関連分野','文化事項','人物','代表作品・史料','入試ポイント','ひっかけ','背景・変化','学習優先度'];
+ const rows=listEvents().map(e=>[e.period,e.year,e.theme,(e.themes||[e.theme]).join(' / '),e.title,e.person,e.work,e.exam,e.trap,e.context,e.level]);
  const q=x=>'"'+String(x??'').replaceAll('"','""')+'"';const csv='\ufeff'+[head,...rows].map(r=>r.map(q).join(',')).join('\r\n')+'\r\n';
  const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
  const a=document.createElement('a');a.href=url;a.download='日本文化史_大学受験対策_表示中の項目.csv';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
 });
+
+/* On-demand source-backed visual reference: Met public domain known works, Wikimedia Commons license-filtered candidates. */
+const ART_MAP=new Map(ENTRIES.map(e=>[e.id,e]));
+const ART_CACHE=new Map();
+const ALLOWED_LICENSE=/^(?:public domain|pd(?:-old)?|cc0|cc by(?:-sa)?(?: [0-9.]+)?|attribution(?: sharealike)?)$/i;
+const imageFigures={
+ '富嶽三十六景':'fig-hokusai',
+ '東海道五十三次':'fig-hiroshige',
+ '役者大首絵':'fig-sharaku',
+ '美人大首絵':'fig-utamaro'
+};
+let galleryRequest=0;
+function artifactSearchUrl(e){return `https://commons.wikimedia.org/w/index.php?search=${encodeURIComponent(e.imageQuery||e.title+' '+e.work)}&title=Special:MediaSearch&type=image`}
+function archiveLinks(e){const val=encodeURIComponent(e.title+' '+e.work);return `<div class="art-elsewhere"><a href="${esc(artifactSearchUrl(e))}" rel="noopener noreferrer" target="_blank">Wikimedia Commonsで画像を探す ↗</a><a href="https://bunka.nii.ac.jp/search?keyword=${val}" rel="noopener noreferrer" target="_blank">文化遺産オンラインで確認 ↗</a><a href="https://emuseum.nich.go.jp/" rel="noopener noreferrer" target="_blank">e国宝を開く ↗</a></div>`}
+function dropTags(x){return String(x||'').replace(/<[^>]+>/g,' ').replace(/&nbsp;/gi,' ').replace(/\s+/g,' ').trim()}
+function licenseAllowed(code){return ALLOWED_LICENSE.test(String(code||'').replace(/\s+/g,' ').trim())}
+function normalizeAsset(e){
+ const f=FIGURES.find(x=>x.id===imageFigures[e.title]);
+ if(!f)return null;
+ return {title:f.title,url:f.image,source:f.url,author:'The Metropolitan Museum of Art',license:'Public Domain',primary:true,exact:false};
+}
+async function searchCommons(term){
+ const url=new URL('https://commons.wikimedia.org/w/api.php');
+ for(const [k,v] of Object.entries({action:'query',generator:'search',gsrsearch:term,gsrnamespace:'6',gsrlimit:'9',prop:'imageinfo',iiprop:'url|extmetadata',iiurlwidth:'900',format:'json',origin:'*'}))url.searchParams.set(k,v);
+ const controller=new AbortController();
+ const timer=setTimeout(()=>controller.abort(),6500);
+ let data;
+ try{const response=await fetch(url.toString(),{mode:'cors',credentials:'omit',signal:controller.signal});
+  if(!response.ok)throw new Error('commons API '+response.status);
+  data=await response.json();
+ }finally{clearTimeout(timer)}
+ const pages=Object.values(data?.query?.pages||{});
+ return pages.map(p=>{
+  const ii=p.imageinfo?.[0];if(!ii)return null;
+  const md=ii.extmetadata||{},license=dropTags(md.LicenseShortName?.value||'');
+  const link=ii.descriptionurl;
+  const src=ii.thumburl||ii.url;
+  if(!licenseAllowed(license)||!src?.startsWith('https://')||!link?.startsWith('https://commons.wikimedia.org/'))return null;
+  if(!/\.(?:png|jpe?g|webp|gif)(?:$|\?)/i.test(src))return null;
+  return {title:p.title.replace(/^File:/,''),url:src,source:link,license,author:dropTags(md.Artist?.value||'').slice(0,120)||'Wikimedia Commonsへの投稿者',primary:false,exact:false};
+ }).filter(Boolean);
+}
+async function collectArt(e){
+ const known=normalizeAsset(e);
+ if(known)return [known]; // Exact museum-source example: show immediately without waiting for Commons.
+ const candidates=[];
+ // Independent queries execute in parallel, each with a bounded timeout.
+ const queries=[e.title,e.imageQuery,e.work].filter(Boolean).map(String).filter((v,i,a)=>a.indexOf(v)===i).slice(0,3);
+ const results=await Promise.all(queries.map(query=>searchCommons(query).catch(()=>[])));
+ for(const found of results)for(const f of found)if(!candidates.some(x=>x.source===f.source))candidates.push(f);
+ // Three candidates max. Never auto-claim that a Commons search result is the exact object.
+ return candidates.slice(0,3);
+}
+function renderArtCards(e,images){
+ const message=images.length?`<div class="art-status">公開ライセンスのある画像を表示しています。${images.some(x=>x.primary)?'美術館収蔵の作品図版を含みます。':''} Commonsの検索結果は<strong>関連画像候補</strong>です。題名と作品が一致するか、各出典ページで確認してください。</div>`:`<div class="art-status warn">利用条件を確認できる画像が見つかりませんでした。誤った画像は表示せず、作品資料へのリンクを案内します。</div>`;
+ const cards=images.length?`<div class="art-grid">${images.map((im,i)=>`<div class="art-card"><div class="art-photo"><img src="${esc(im.url)}" alt="${esc(im.title)}（${im.primary?'公開図版':'関連画像候補'}）" loading="${i===0?'eager':'lazy'}" decoding="async" referrerpolicy="no-referrer"></div><div class="art-card-text"><strong>${esc(im.title)}</strong><div class="art-credit">${esc(im.author)} · ${esc(im.license)}</div><a href="${esc(im.source)}" target="_blank" rel="noopener noreferrer">出典・利用条件を確認 ↗</a></div></div>`).join('')}</div>`:'';
+ return message+cards+archiveLinks(e);
+}
+async function viewArtwork(e){
+ const dialog=$('#art-dialog');const request=++galleryRequest;
+ $('#art-heading').textContent=e.title;
+ $('#art-subtitle').textContent=`${e.period} / ${e.year} · ${e.person||'作者未詳'} · ${e.work}`;
+ $('#art-content').innerHTML='<div class="art-loading"><span aria-hidden="true">◌</span>作品画像とライセンス情報を確認しています…</div>';
+ if(!dialog.open)dialog.showModal();
+ if(ART_CACHE.has(e.id)){$('#art-content').innerHTML=renderArtCards(e,ART_CACHE.get(e.id));return}
+ const images=await collectArt(e);if(request!==galleryRequest||!dialog.open)return;
+ ART_CACHE.set(e.id,images);$('#art-content').innerHTML=renderArtCards(e,images);
+}
+$('#art-close').addEventListener('click',()=>{$('#art-dialog').close();galleryRequest++});
+$('#art-dialog').addEventListener('click',ev=>{if(ev.target===$('#art-dialog')){$('#art-dialog').close();galleryRequest++}});
+$('#art-dialog').addEventListener('close',()=>galleryRequest++);
+$('#art-content').addEventListener('error',ev=>{if(ev.target.tagName==='IMG'){const photo=ev.target.closest('.art-photo');if(photo)photo.innerHTML='<span style="font-size:11px;padding:12px;color:#657784">画像の読込に失敗しました。出典リンクで確認してください。</span>';}},true);
+$('#timeline').addEventListener('click',ev=>{const b=ev.target.closest('[data-art]');if(!b)return;const e=ART_MAP.get(b.dataset.art);if(e)viewArtwork(e)});
+
 /* EXAM DRILL — fixed, editorially checked items; don't invent options from arbitrary records. */
 const quiz={set:[],index:0,right:0,answers:[],currentAnswer:null,started:false};
 function shuffled(arr){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}

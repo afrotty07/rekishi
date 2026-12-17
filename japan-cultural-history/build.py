@@ -1,40 +1,21 @@
 #!/usr/bin/env python3
-"""Rebuild the Japanese cultural-history static site from the editable JSON files.
-
-Only Python's standard library is required. `events.json` is the canonical data.
-"""
-from __future__ import annotations
-import csv
-import json
+"""Build Japanese cultural-history exam site with source-backed image viewer."""
 from pathlib import Path
-
-P = Path(__file__).resolve().parent
-
-def json_text(filename: str):
-    return json.loads((P / filename).read_text(encoding="utf-8"))
-
-items = json_text("events.json")
-questions = json_text("questions.json")
-figures = json_text("figures.json")
-items.sort(key=lambda x: (x["order"], x["title"]))
-html = (P / "template.html").read_text(encoding="utf-8")
-subs = {
-    "__EVENTS__": json.dumps(items, ensure_ascii=False, separators=(",", ":")),
-    "__QUESTIONS__": json.dumps(questions, ensure_ascii=False, separators=(",", ":")),
-    "__FIGURES__": json.dumps(figures, ensure_ascii=False, separators=(",", ":")),
-    "__COUNT__": str(len(items)),
-    "__QCOUNT__": str(len(questions)),
-    "__CSS__": (P / "site.css").read_text(encoding="utf-8"),
-    "__APP_JS__": (P / "site.js").read_text(encoding="utf-8"),
-}
-for token, value in subs.items():
-    if token not in html:
-        raise ValueError(f"Missing template placeholder: {token}")
-    html = html.replace(token, value)
-(P / "index.html").write_text(html, encoding="utf-8")
-with (P / "timeline.csv").open("w", encoding="utf-8-sig", newline="") as f:
-    writer = csv.writer(f)
-    writer.writerow(["文化区分", "目安年代", "分野", "文化事項", "人物", "作品・史料", "入試ポイント", "ひっかけ対策", "歴史的文脈", "学習優先度"])
-    for e in items:
-        writer.writerow([e["period"], e["year"], e["theme"], e["title"], e["person"], e["work"], e["exam"], e.get("trap", ""), e.get("context", ""), e["level"]])
-print(f"Built {len(items)} cultural events, {len(questions)} exam questions, {len(figures)} illustrated examples")
+import json, csv
+base=Path(__file__).resolve().parent
+entries=json.loads((base/'events.json').read_text(encoding='utf-8'))
+questions=json.loads((base/'questions.json').read_text(encoding='utf-8'))
+figures=json.loads((base/'figures.json').read_text(encoding='utf-8'))
+template=(base/'template.html').read_text(encoding='utf-8')
+css=(base/'site.css').read_text(encoding='utf-8')
+js=(base/'site.js').read_text(encoding='utf-8')
+replacements={'__COUNT__':str(len(entries)),'__QCOUNT__':str(len(questions)),'__CSS__':css,'__EVENTS__':json.dumps(entries,ensure_ascii=False,separators=(',',':')),'__QUESTIONS__':json.dumps(questions,ensure_ascii=False,separators=(',',':')),'__FIGURES__':json.dumps(figures,ensure_ascii=False,separators=(',',':')),'__APP_JS__':js}
+for k in replacements:
+ if k not in template:raise ValueError(f'Missing placeholder {k}')
+ template=template.replace(k,replacements[k])
+(base/'index.html').write_text(template,encoding='utf-8')
+with (base/'timeline.csv').open('w',encoding='utf-8-sig',newline='') as f:
+ w=csv.writer(f)
+ w.writerow(['文化区分','年代','主分野','関連分野','文化事項','人物','代表作品・史料','入試ポイント','ひっかけ','背景・変化','学習優先度'])
+ for e in sorted(entries,key=lambda x:x['order']):w.writerow([e['period'],e['year'],e['theme'],' / '.join(e.get('themes',[e['theme']])),e['title'],e['person'],e['work'],e['exam'],e.get('trap',''),e.get('context',''),e['level']])
+print(f'{len(entries)} culture entries, {len(questions)} questions, {len(figures)} fixed visual drills')
